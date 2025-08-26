@@ -1,0 +1,37 @@
+2025-07-03 19:24:23,888 -> faker.factory -> DEBUG ->factory.py--factory:20 -> Not in REPL -> leaving logger event level as is.
+2025-07-03 19:24:27,371 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.address`.
+2025-07-03 19:24:27,388 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `en_US`.
+2025-07-03 19:24:27,396 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.automotive`.
+2025-07-03 19:24:27,408 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `en_US`.
+2025-07-03 19:24:28,231 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.bank`.
+2025-07-03 19:24:28,576 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2025-07-03 19:24:28,951 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.barcode`.
+2025-07-03 19:24:28,985 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.barcode` has been localized to `en_US`.
+2025-07-03 19:24:29,067 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.color`.
+2025-07-03 19:24:29,688 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.color` has been localized to `en_US`.
+2025-07-03 19:24:29,833 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.company`.
+2025-07-03 19:24:30,210 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `en_US`.
+2025-07-03 19:24:30,288 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2025-07-03 19:24:30,342 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `en_US`.
+2025-07-03 19:24:30,429 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.currency`.
+2025-07-03 19:24:30,550 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.currency` has been localized to `en_US`.
+2025-07-03 19:24:30,667 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.date_time`.
+2025-07-03 19:24:31,008 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `en_US`.
+2025-07-03 19:24:31,075 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 19:24:31,449 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 19:24:31,455 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 19:24:31,464 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.geo`.
+2025-07-03 19:24:31,498 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.geo` has been localized to `en_US`.
+2025-07-03 19:24:31,545 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.internet`.
+2025-07-03 19:24:31,661 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `en_US`.
+2025-07-03 19:24:31,707 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.isbn`.
+2025-07-03 19:24:31,717 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.isbn` has been localized to `en_US`.
+2025-07-03 19:24:31,797 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.job`.
+2025-07-03 19:24:31,943 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `en_US`.
+2025-07-03 19:24:31,978 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.lorem`.
+2025-07-03 19:24:33,293 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `en_US`.
+2025-07-03 19:24:33,297 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.misc`.
+2025-07-03 19:24:33,353 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.misc` has been localized to `en_US`.
+2025-07-03 19:24:33,383 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.passport`.
+2025-07-03 19:24:33,440 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.passport` has been localized to `en_US`.
+2025-07-03 19:24:33,468 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.person`.

@@ -1,0 +1,131 @@
+2025-07-03 22:19:41,279 -> faker.factory -> DEBUG ->factory.py--factory:20 -> Not in REPL -> leaving logger event level as is.
+2025-07-03 22:19:42,278 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.address`.
+2025-07-03 22:19:42,286 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `en_US`.
+2025-07-03 22:19:42,291 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.automotive`.
+2025-07-03 22:19:42,299 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `en_US`.
+2025-07-03 22:19:43,065 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.bank`.
+2025-07-03 22:19:43,070 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2025-07-03 22:19:46,121 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.barcode`.
+2025-07-03 22:19:46,123 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.barcode` has been localized to `en_US`.
+2025-07-03 22:19:46,126 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.color`.
+2025-07-03 22:19:46,132 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.color` has been localized to `en_US`.
+2025-07-03 22:19:46,133 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.company`.
+2025-07-03 22:19:46,141 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `en_US`.
+2025-07-03 22:19:46,143 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2025-07-03 22:19:46,144 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `en_US`.
+2025-07-03 22:19:46,146 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.currency`.
+2025-07-03 22:19:46,151 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.currency` has been localized to `en_US`.
+2025-07-03 22:19:46,153 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.date_time`.
+2025-07-03 22:19:46,161 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `en_US`.
+2025-07-03 22:19:46,163 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,163 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,163 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,163 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.geo`.
+2025-07-03 22:19:46,166 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.geo` has been localized to `en_US`.
+2025-07-03 22:19:46,167 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.internet`.
+2025-07-03 22:19:46,176 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `en_US`.
+2025-07-03 22:19:46,178 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.isbn`.
+2025-07-03 22:19:46,179 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.isbn` has been localized to `en_US`.
+2025-07-03 22:19:46,181 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.job`.
+2025-07-03 22:19:46,189 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `en_US`.
+2025-07-03 22:19:46,191 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.lorem`.
+2025-07-03 22:19:46,197 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `en_US`.
+2025-07-03 22:19:46,198 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.misc`.
+2025-07-03 22:19:46,199 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.misc` has been localized to `en_US`.
+2025-07-03 22:19:46,202 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.passport`.
+2025-07-03 22:19:46,203 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.passport` has been localized to `en_US`.
+2025-07-03 22:19:46,205 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.person`.
+2025-07-03 22:19:46,218 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.person` has been localized to `en_US`.
+2025-07-03 22:19:46,225 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2025-07-03 22:19:46,236 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.phone_number` has been localized to `en_US`.
+2025-07-03 22:19:46,238 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,239 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,239 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,239 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.ssn`.
+2025-07-03 22:19:46,247 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.ssn` has been localized to `en_US`.
+2025-07-03 22:19:46,251 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-03 22:19:46,252 -> root -> INFO ->conftest.py--conftest:25 -> 
+========== 正在加载环境: dev ==========
+2025-07-03 22:19:46,252 -> root -> INFO ->conftest.py--conftest:26 -> 命令行参数获取到的环境名: dev
+2025-07-03 22:19:46,252 -> root -> INFO ->conftest.py--conftest:27 -> 尝试加载文件: .env.dev
+2025-07-03 22:19:46,254 -> root -> INFO ->conftest.py--conftest:32 -> 加载后的配置:
+2025-07-03 22:19:46,254 -> root -> INFO ->conftest.py--conftest:33 -> API_BASE_URL: http://10.59.9.32
+2025-07-03 22:19:46,255 -> root -> INFO ->conftest.py--conftest:34 -> AUTH_TOKEN: test_token_test
+2025-07-03 22:19:46,255 -> root -> INFO ->conftest.py--conftest:35 -> COOKIE: JSESSIONID=AF531E011FD1BEF02C99FCBEECD39B5F; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=2040
+2025-07-03 22:19:46,268 -> root -> INFO ->test_return_shipping.py--test_return_shipping:65 -> 测试执行前
+2025-07-03 22:19:46,288 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.address`.
+2025-07-03 22:19:46,299 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `zh_CN`.
+2025-07-03 22:19:46,301 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.automotive`.
+2025-07-03 22:19:46,310 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `zh_CN`.
+2025-07-03 22:19:46,312 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.bank`.
+2025-07-03 22:19:46,316 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.bank` has been localized to `zh_CN`.
+2025-07-03 22:19:46,318 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.barcode`.
+2025-07-03 22:19:46,320 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.barcode`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,320 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.color`.
+2025-07-03 22:19:46,325 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.color`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,326 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.company`.
+2025-07-03 22:19:46,334 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `zh_CN`.
+2025-07-03 22:19:46,336 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.credit_card`.
+2025-07-03 22:19:46,338 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `zh_CN`.
+2025-07-03 22:19:46,340 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.currency`.
+2025-07-03 22:19:46,345 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.currency`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,345 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.date_time`.
+2025-07-03 22:19:46,354 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `zh_CN`.
+2025-07-03 22:19:46,356 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,356 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,356 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,357 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.geo`.
+2025-07-03 22:19:46,359 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.geo`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,359 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.internet`.
+2025-07-03 22:19:46,365 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `zh_CN`.
+2025-07-03 22:19:46,367 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.isbn`.
+2025-07-03 22:19:46,367 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.isbn`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,368 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.job`.
+2025-07-03 22:19:46,374 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `zh_CN`.
+2025-07-03 22:19:46,376 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.lorem`.
+2025-07-03 22:19:46,380 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `zh_CN`.
+2025-07-03 22:19:46,383 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.misc`.
+2025-07-03 22:19:46,384 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.misc`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,385 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.passport`.
+2025-07-03 22:19:46,386 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.passport`. Locale reset to `en_US` for this provider.
+2025-07-03 22:19:46,386 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.person`.
+2025-07-03 22:19:46,399 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.person` has been localized to `zh_CN`.
+2025-07-03 22:19:46,401 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.phone_number`.
+2025-07-03 22:19:46,413 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.phone_number` has been localized to `zh_CN`.
+2025-07-03 22:19:46,415 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.profile` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,415 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.python` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,415 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.sbn` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,415 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.ssn`.
+2025-07-03 22:19:46,423 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.ssn` has been localized to `zh_CN`.
+2025-07-03 22:19:46,428 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.user_agent` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-03 22:19:46,464 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-03 22:19:46,465 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-03 22:19:46,465 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=AF531E011FD1BEF02C99FCBEECD39B5F; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=2040'}
+2025-07-03 22:19:46,466 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': '丁秀梅', 'keHuBianMa': '丁秀梅', 'keHuShuXing': '93057', 'keHuZhuangTai': '09213', 'zhongWenQch': '丁秀梅'}
+2025-07-03 22:19:46,489 -> root -> INFO ->test_return_shipping.py--test_return_shipping:130 -> {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-03 22:19:46,950 -> root -> INFO ->test_return_shipping.py--test_return_shipping:133 -> 所有断言执行完毕，汇总结果
+2025-07-03 22:19:47,215 -> root -> INFO ->test_return_shipping.py--test_return_shipping:137 -> (('丁秀梅',),)
+2025-07-03 22:19:47,993 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-03 22:19:47,993 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-03 22:19:47,993 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=AF531E011FD1BEF02C99FCBEECD39B5F; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=2040'}
+2025-07-03 22:19:47,993 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '丁-丁', 'cfWenCeng': '恒温', 'chpShuXing': '日用', 'gaoDanPin': 12, 'shpBianMa': '87442', 'shpMingCheng': '张琴', 'shlDanWei': '个'}
+2025-07-03 22:19:48,013 -> root -> INFO ->test_return_shipping.py--test_return_shipping:171 -> {"success":true,"msg":"商品信息添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"商品信息添加成功\",\"success\":true}"}
+2025-07-03 22:19:48,020 -> root -> INFO ->test_return_shipping.py--test_return_shipping:174 -> 所有断言执行完毕，汇总结果
+2025-07-03 22:19:48,026 -> root -> INFO ->test_return_shipping.py--test_return_shipping:179 -> 添加商品True
+2025-07-03 22:19:48,026 -> root -> INFO ->test_return_shipping.py--test_return_shipping:181 -> True
+2025-07-03 22:19:48,027 -> root -> INFO ->test_return_shipping.py--test_return_shipping:182 -> 断言
+2025-07-03 22:19:48,062 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-03 22:19:48,063 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-03 22:19:48,063 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=AF531E011FD1BEF02C99FCBEECD39B5F; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=2040'}
+2025-07-03 22:19:48,063 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '丁', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '87442-张琴-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-03 22:19:48,094 -> root -> INFO ->test_return_shipping.py--test_return_shipping:246 -> {"success":true,"msg":"进货通知添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"进货通知添加成功\",\"success\":true}"}
+2025-07-03 22:19:48,108 -> root -> INFO ->test_return_shipping.py--test_return_shipping:249 -> 所有断言执行完毕，汇总结果
+2025-07-03 22:19:48,119 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-03 22:19:48,120 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-03 22:19:48,120 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=AF531E011FD1BEF02C99FCBEECD39B5F; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=2040'}
+2025-07-03 22:19:48,120 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '丁', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '87442-张琴-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-03 22:19:48,163 -> root -> INFO ->test_return_shipping.py--test_return_shipping:299 -> {"success":true,"msg":"进货通知添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"进货通知添加成功\",\"success\":true}"}
+2025-07-03 22:19:48,172 -> root -> INFO ->test_return_shipping.py--test_return_shipping:302 -> 所有断言执行完毕，汇总结果
+2025-07-03 22:19:48,242 -> root -> INFO ->test_return_shipping.py--test_return_shipping:93 -> 测试执行后
+2025-07-03 22:19:48,247 -> root -> INFO ->conftest.py--conftest:41 -> 
+测试完成，使用的环境: dev

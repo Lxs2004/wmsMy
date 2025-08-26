@@ -1,0 +1,28 @@
+2025-07-08 21:37:07 [[32mINFO[0m] 测试执行前
+2025-07-08 21:37:07 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:37:07 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 21:37:07 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:37:07 [[32mINFO[0m] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:37:07 [[32mINFO[0m] 其他入库
+2025-07-08 21:37:07 [[32mINFO[0m] 测试执行后
+2025-07-08 21:37:14 [[32mINFO[0m] 测试执行前
+2025-07-08 21:37:14 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:37:14 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 21:37:14 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:37:14 [[32mINFO[0m] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:37:14 [[32mINFO[0m] 其他入库
+2025-07-08 21:37:15 [[32mINFO[0m] 测试执行后
+2025-07-08 21:37:18 [[32mINFO[0m] 测试执行前
+2025-07-08 21:37:18 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:37:18 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 21:37:18 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:37:18 [[32mINFO[0m] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:37:18 [[32mINFO[0m] 其他入库
+2025-07-08 21:37:18 [[32mINFO[0m] 测试执行后
+2025-07-08 21:37:19 [[32mINFO[0m] 测试执行前
+2025-07-08 21:37:19 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:37:19 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 21:37:19 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:37:19 [[32mINFO[0m] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:37:19 [[32mINFO[0m] 其他入库
+2025-07-08 21:37:19 [[32mINFO[0m] 测试执行后

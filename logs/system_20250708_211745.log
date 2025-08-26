@@ -1,0 +1,91 @@
+2025-07-08 21:17:45,683 -> faker.factory -> DEBUG ->factory.py--factory:20 -> Not in REPL -> leaving logger event level as is.
+2025-07-08 21:17:45,849 -> faker.factory -> DEBUG ->factory.py--factory:20 -> Not in REPL -> leaving logger event level as is.
+2025-07-08 21:17:47,211 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.address`.
+2025-07-08 21:17:47,374 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `zh_CN`.
+2025-07-08 21:17:47,374 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `zh_CN`.
+2025-07-08 21:17:47,377 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.automotive`.
+2025-07-08 21:17:47,378 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.automotive`.
+2025-07-08 21:17:47,385 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `zh_CN`.
+2025-07-08 21:17:47,386 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `zh_CN`.
+2025-07-08 21:17:47,387 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.bank`.
+2025-07-08 21:17:47,388 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.bank`.
+2025-07-08 21:17:47,393 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.bank` has been localized to `zh_CN`.
+2025-07-08 21:17:47,394 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.bank` has been localized to `zh_CN`.
+2025-07-08 21:17:47,396 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.barcode`.
+2025-07-08 21:17:47,396 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.barcode`.
+2025-07-08 21:17:47,397 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.barcode`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,398 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.barcode`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,400 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.color`.
+2025-07-08 21:17:47,401 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.color`.
+2025-07-08 21:17:47,405 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.color`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,406 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.color`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,407 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.company`.
+2025-07-08 21:17:47,408 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.company`.
+2025-07-08 21:17:47,414 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `zh_CN`.
+2025-07-08 21:17:47,414 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `zh_CN`.
+2025-07-08 21:17:47,416 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.credit_card`.
+2025-07-08 21:17:47,416 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.credit_card`.
+2025-07-08 21:17:47,417 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `zh_CN`.
+2025-07-08 21:17:47,418 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `zh_CN`.
+2025-07-08 21:17:47,419 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.currency`.
+2025-07-08 21:17:47,420 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.currency`.
+2025-07-08 21:17:47,425 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.currency`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,426 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.currency`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,427 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.date_time`.
+2025-07-08 21:17:47,429 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.date_time`.
+2025-07-08 21:17:47,435 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `zh_CN`.
+2025-07-08 21:17:47,436 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `zh_CN`.
+2025-07-08 21:17:47,437 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,438 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,438 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,438 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.geo`.
+2025-07-08 21:17:47,438 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,438 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,438 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,439 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.geo`.
+2025-07-08 21:17:47,439 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.geo`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,440 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.geo`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,441 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.internet`.
+2025-07-08 21:17:47,442 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.internet`.
+2025-07-08 21:17:47,448 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `zh_CN`.
+2025-07-08 21:17:47,449 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `zh_CN`.
+2025-07-08 21:17:47,451 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.isbn`.
+2025-07-08 21:17:47,451 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.isbn`.
+2025-07-08 21:17:47,452 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.isbn`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,452 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.isbn`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,454 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.job`.
+2025-07-08 21:17:47,454 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.job`.
+2025-07-08 21:17:47,459 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `zh_CN`.
+2025-07-08 21:17:47,460 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `zh_CN`.
+2025-07-08 21:17:47,463 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.lorem`.
+2025-07-08 21:17:47,463 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.lorem`.
+2025-07-08 21:17:47,468 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `zh_CN`.
+2025-07-08 21:17:47,468 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `zh_CN`.
+2025-07-08 21:17:47,470 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.misc`.
+2025-07-08 21:17:47,470 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.misc`.
+2025-07-08 21:17:47,470 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.misc`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,470 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.misc`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,472 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.passport`.
+2025-07-08 21:17:47,472 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.passport`.
+2025-07-08 21:17:47,473 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.passport`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,473 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `zh_CN` is not available for provider `faker.providers.passport`. Locale reset to `en_US` for this provider.
+2025-07-08 21:17:47,475 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.person`.
+2025-07-08 21:17:47,476 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.person`.
+2025-07-08 21:17:47,487 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.person` has been localized to `zh_CN`.
+2025-07-08 21:17:47,487 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.person` has been localized to `zh_CN`.
+2025-07-08 21:17:47,491 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.phone_number`.
+2025-07-08 21:17:47,492 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.phone_number`.
+2025-07-08 21:17:47,500 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.phone_number` has been localized to `zh_CN`.
+2025-07-08 21:17:47,502 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.phone_number` has been localized to `zh_CN`.
+2025-07-08 21:17:47,502 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.profile` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,502 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.python` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,502 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.sbn` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,503 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.ssn`.
+2025-07-08 21:17:47,504 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.profile` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,504 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.python` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,505 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.sbn` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,505 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `zh_CN` in provider `faker.providers.ssn`.
+2025-07-08 21:17:47,511 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.ssn` has been localized to `zh_CN`.
+2025-07-08 21:17:47,515 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.ssn` has been localized to `zh_CN`.
+2025-07-08 21:17:47,517 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.user_agent` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.
+2025-07-08 21:17:47,521 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.user_agent` does not feature localization. Specified locale `zh_CN` is not utilized for this provider.

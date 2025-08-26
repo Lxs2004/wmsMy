@@ -1,0 +1,7 @@
+2025-07-11 11:36:07 [INFO] 测试执行前
+2025-07-11 11:36:07 [INFO] 请求方式：post
+2025-07-11 11:36:07 [INFO] 接口地址：http://10.59.9.32/jeewms/wmsAppUserController.do
+2025-07-11 11:36:07 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:07 [INFO] 请求体值：{'id': '', 'createName': '', 'createBy': '', 'createDate': '', 'updateName': '', 'updateBy': '', 'updateDate': '', 'sysOrgCode': '', 'sysCompanyCode': '', 'query1': '', 'query2': '', 'query3': '', 'query4': '', 'query5': '', 'query6': '', 'doAdd': '', 'appuserCode': '杨健', 'approleCode': '002'}
+2025-07-11 11:36:07 [INFO] 查询角色信息列表:
+2025-07-11 11:36:07 [INFO] 测试执行后

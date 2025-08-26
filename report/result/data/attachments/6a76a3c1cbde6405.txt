@@ -1,0 +1,8 @@
+2025-07-11 11:42:33 [INFO] 测试执行前
+2025-07-11 11:42:33 [INFO] 请求方式：post
+2025-07-11 11:42:33 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-11 11:42:33 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:42:33 [INFO] 请求体值：{'xingYeFenLei': '易桂芳', 'keHuBianMa': '66889923666', 'keHuShuXing': 1213, 'keHuZhuangTai': 455262, 'zhongWenQch': 'huyaoyao6666'}
+2025-07-11 11:42:33 [INFO] 查询客户信息列表:
+2025-07-11 11:42:33 [ERROR] 测试用例 test_add_consumer_case_01 执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:42:33 [INFO] 测试执行后

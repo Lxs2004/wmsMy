@@ -1,0 +1,102 @@
+2025-07-11 11:43:38 [INFO] ===== 测试方法开始 =====
+2025-07-11 11:43:38 [INFO] 请求参数: {'doAdd': '', 'id': '', 'suoShuKeHu': 53652, 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': '12', 'shpBianMa': 32256, 'shpMingCheng': '9芒果', 'shlDanWei': '北京', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-11 11:43:38 [INFO] 请求方式：post
+2025-07-11 11:43:38 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-11 11:43:38 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:43:38 [INFO] 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': 53652, 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': '12', 'shpBianMa': 32256, 'shpMingCheng': '9芒果', 'shlDanWei': '北京', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-11 11:43:38 [INFO] 响应结果: 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:43:38 [INFO] ===== 测试方法结束 =====
+2025-07-11 11:43:39 [INFO] ===== 测试方法开始 =====
+2025-07-11 11:43:39 [INFO] 请求参数: {'doAdd': '', 'id': '', 'suoShuKeHu': 53652, 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': '12', 'shpBianMa': 74008, 'shpMingCheng': '2芒果', 'shlDanWei': '北京', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-11 11:43:39 [INFO] 请求方式：post
+2025-07-11 11:43:39 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-11 11:43:39 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:43:39 [INFO] 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': 53652, 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': '12', 'shpBianMa': 74008, 'shpMingCheng': '2芒果', 'shlDanWei': '北京', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-11 11:43:39 [INFO] 响应结果: 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:43:39 [INFO] ===== 测试方法结束 =====
+2025-07-11 11:43:45 [INFO] ===== 测试方法开始 =====
+2025-07-11 11:43:45 [INFO] 请求参数: {'doAdd': '', 'id': '', 'suoShuKeHu': 53652, 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': '12', 'shpBianMa': 64129, 'shpMingCheng': '3芒果', 'shlDanWei': '北京', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-11 11:43:45 [INFO] 请求方式：post
+2025-07-11 11:43:45 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-11 11:43:45 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:43:45 [INFO] 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': 53652, 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': '12', 'shpBianMa': 64129, 'shpMingCheng': '3芒果', 'shlDanWei': '北京', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-11 11:43:45 [INFO] 响应结果: 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:43:45 [INFO] ===== 测试方法结束 =====

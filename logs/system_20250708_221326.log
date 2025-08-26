@@ -1,0 +1,884 @@
+2025-07-08 22:13:26,605 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.address`.
+2025-07-08 22:13:26,615 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `en_US`.
+2025-07-08 22:13:26,620 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.automotive`.
+2025-07-08 22:13:26,628 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `en_US`.
+2025-07-08 22:13:26,631 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.bank`.
+2025-07-08 22:13:28,167 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2025-07-08 22:13:28,170 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.barcode`.
+2025-07-08 22:13:28,171 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.barcode` has been localized to `en_US`.
+2025-07-08 22:13:28,171 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.color`.
+2025-07-08 22:13:28,177 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.color` has been localized to `en_US`.
+2025-07-08 22:13:28,178 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.company`.
+2025-07-08 22:13:28,185 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `en_US`.
+2025-07-08 22:13:28,187 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2025-07-08 22:13:28,190 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `en_US`.
+2025-07-08 22:13:28,192 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.currency`.
+2025-07-08 22:13:28,198 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.currency` has been localized to `en_US`.
+2025-07-08 22:13:28,199 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.date_time`.
+2025-07-08 22:13:28,207 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `en_US`.
+2025-07-08 22:13:28,208 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,208 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,209 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,209 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.geo`.
+2025-07-08 22:13:28,213 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.geo` has been localized to `en_US`.
+2025-07-08 22:13:28,213 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.internet`.
+2025-07-08 22:13:28,219 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `en_US`.
+2025-07-08 22:13:28,222 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.isbn`.
+2025-07-08 22:13:28,222 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.isbn` has been localized to `en_US`.
+2025-07-08 22:13:28,222 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.job`.
+2025-07-08 22:13:28,229 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `en_US`.
+2025-07-08 22:13:28,231 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.lorem`.
+2025-07-08 22:13:28,237 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `en_US`.
+2025-07-08 22:13:28,237 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.misc`.
+2025-07-08 22:13:28,238 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.misc` has been localized to `en_US`.
+2025-07-08 22:13:28,238 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.passport`.
+2025-07-08 22:13:28,239 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.passport` has been localized to `en_US`.
+2025-07-08 22:13:28,240 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.person`.
+2025-07-08 22:13:28,254 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.person` has been localized to `en_US`.
+2025-07-08 22:13:28,261 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2025-07-08 22:13:28,271 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.phone_number` has been localized to `en_US`.
+2025-07-08 22:13:28,273 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,274 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,274 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,274 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.ssn`.
+2025-07-08 22:13:28,282 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.ssn` has been localized to `en_US`.
+2025-07-08 22:13:28,285 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-07-08 22:13:28,286 -> root -> INFO ->conftest.py--conftest:25 -> 
+========== 正在加载环境: dev ==========
+2025-07-08 22:13:28,287 -> root -> INFO ->conftest.py--conftest:26 -> 命令行参数获取到的环境名: dev
+2025-07-08 22:13:28,287 -> root -> INFO ->conftest.py--conftest:27 -> 尝试加载文件: .env.dev
+2025-07-08 22:13:28,290 -> root -> INFO ->conftest.py--conftest:32 -> 加载后的配置:
+2025-07-08 22:13:28,290 -> root -> INFO ->conftest.py--conftest:33 -> API_BASE_URL: http://10.59.9.32
+2025-07-08 22:13:28,290 -> root -> INFO ->conftest.py--conftest:34 -> AUTH_TOKEN: test_token_dev
+2025-07-08 22:13:28,291 -> root -> INFO ->conftest.py--conftest:35 -> COOKIE: JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990
+2025-07-08 22:13:28,291 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:28,306 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:28,306 -> root -> ERROR ->test_Temperature.py--test_Temperature:115 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:28,307 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:28,307 -> root -> ERROR ->test_Temperature.py--test_Temperature:122 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:28,849 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:39,156 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:39,294 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:39,294 -> root -> ERROR ->test_Temperature.py--test_Temperature:115 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:39,294 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:39,300 -> root -> ERROR ->test_Temperature.py--test_Temperature:122 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:39,321 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:42,669 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:42,683 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:42,683 -> root -> ERROR ->test_Temperature.py--test_Temperature:115 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:42,684 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:42,684 -> root -> ERROR ->test_Temperature.py--test_Temperature:122 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:42,698 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:48,081 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:48,096 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:48,097 -> root -> ERROR ->test_Temperature.py--test_Temperature:115 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:48,097 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:48,098 -> root -> ERROR ->test_Temperature.py--test_Temperature:122 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:48,110 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:51,185 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:51,197 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:51,198 -> root -> ERROR ->test_Temperature.py--test_Temperature:177 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:51,198 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:51,198 -> root -> ERROR ->test_Temperature.py--test_Temperature:184 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:51,210 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:52,225 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:52,240 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:52,240 -> root -> ERROR ->test_Temperature.py--test_Temperature:177 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:52,241 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:52,241 -> root -> ERROR ->test_Temperature.py--test_Temperature:184 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:52,252 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:54,034 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:54,045 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:54,046 -> root -> ERROR ->test_Temperature.py--test_Temperature:177 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:54,046 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:54,047 -> root -> ERROR ->test_Temperature.py--test_Temperature:184 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:54,058 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:55,073 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:55,086 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,086 -> root -> ERROR ->test_Temperature.py--test_Temperature:177 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,087 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,087 -> root -> ERROR ->test_Temperature.py--test_Temperature:184 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,096 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:55,112 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:55,129 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,129 -> root -> ERROR ->test_Temperature.py--test_Temperature:224 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,129 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,129 -> root -> ERROR ->test_Temperature.py--test_Temperature:231 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:55,139 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:56,154 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:56,184 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:56,185 -> root -> ERROR ->test_Temperature.py--test_Temperature:224 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:56,185 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:56,185 -> root -> ERROR ->test_Temperature.py--test_Temperature:231 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:56,195 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:13:57,971 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:13:57,986 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:57,987 -> root -> ERROR ->test_Temperature.py--test_Temperature:224 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:57,987 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:57,987 -> root -> ERROR ->test_Temperature.py--test_Temperature:231 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:13:57,997 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:14:00,899 -> root -> INFO ->test_Temperature.py--test_Temperature:30 -> ===== 测试方法开始 =====
+2025-07-08 22:14:00,932 -> root -> ERROR ->test_Temperature.py--test_Temperature:54 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:14:00,933 -> root -> ERROR ->test_Temperature.py--test_Temperature:224 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:14:00,934 -> root -> ERROR ->test_Temperature.py--test_Temperature:64 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:14:00,934 -> root -> ERROR ->test_Temperature.py--test_Temperature:231 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:14:00,961 -> root -> INFO ->test_Temperature.py--test_Temperature:43 -> ===== 测试方法结束 =====
+2025-07-08 22:14:06,201 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:06,228 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:06,240 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:06,253 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:06,255 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:06,256 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-08 22:14:06,256 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:06,256 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 76010, 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': '天益科技有限公司', 'diZhi': '广西壮族自治区峰市长寿廖街K座 831085', 'zhuLianXiRen': '曹勇', 'shouJi': '18096215767'}
+2025-07-08 22:14:06,280 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:148 -> 添加客户响应: {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-08 22:14:06,336 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:167 -> 客户编码验证通过: 76010
+2025-07-08 22:14:06,347 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:178 -> 企业名称验证通过: 天益科技有限公司
+2025-07-08 22:14:06,368 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:06,380 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:06,387 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:06,394 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:06,399 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:06,404 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:06,409 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:06,436 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:06,480 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:06,486 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:06,487 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:08,269 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:08,294 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:08,308 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:08,320 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:08,322 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:08,322 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-08 22:14:08,322 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:08,322 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 69109, 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': '昊嘉信息有限公司', 'diZhi': '重庆市鑫县双滦澳门街x座 119348', 'zhuLianXiRen': '李慧', 'shouJi': '13973195941'}
+2025-07-08 22:14:08,341 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:148 -> 添加客户响应: {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-08 22:14:08,352 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:167 -> 客户编码验证通过: 69109
+2025-07-08 22:14:08,362 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:178 -> 企业名称验证通过: 昊嘉信息有限公司
+2025-07-08 22:14:08,435 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:08,443 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:08,457 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:08,465 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:08,469 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:08,474 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:08,480 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:08,486 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:08,492 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:08,498 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:08,499 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:11,659 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:11,687 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:11,701 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:11,713 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:11,715 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:11,715 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-08 22:14:11,716 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:11,716 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 53076, 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': '太极科技有限公司', 'diZhi': '西藏自治区荣市平山宋街T座 884586', 'zhuLianXiRen': '郎秀珍', 'shouJi': '13894188178'}
+2025-07-08 22:14:11,735 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:148 -> 添加客户响应: {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-08 22:14:11,746 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:167 -> 客户编码验证通过: 53076
+2025-07-08 22:14:11,756 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:178 -> 企业名称验证通过: 太极科技有限公司
+2025-07-08 22:14:11,778 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:11,786 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:11,793 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:11,801 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:11,806 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:11,811 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:11,817 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:11,824 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:11,830 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:11,835 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:11,835 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:12,855 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:12,894 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:12,906 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:12,919 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:12,921 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:13,679 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-08 22:14:13,679 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:13,679 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 10495, 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': '创汇科技有限公司', 'diZhi': '内蒙古自治区秀梅市兴山王街P座 624011', 'zhuLianXiRen': '宋莉', 'shouJi': '15345081143'}
+2025-07-08 22:14:13,698 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:148 -> 添加客户响应: {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-08 22:14:13,709 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:167 -> 客户编码验证通过: 10495
+2025-07-08 22:14:13,720 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:178 -> 企业名称验证通过: 创汇科技有限公司
+2025-07-08 22:14:13,744 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:13,752 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:13,759 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:13,766 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:13,770 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:13,775 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:13,780 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:13,799 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:13,807 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:13,813 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:13,814 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:16,895 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:16,922 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:16,933 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:16,944 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:16,945 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:16,946 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdSupController.do
+2025-07-08 22:14:16,946 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:16,946 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 60212, 'zhongWenQch': '创汇科技有限公司', 'diZhi': '辽宁省雷县东城上海街M座 495884', 'zhuLianXiRen': '卢兵', 'dianHua': '', 'shouji': '18213915927', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 22:14:16,966 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:237 -> 添加供应商响应: {"success":true,"msg":"供应商添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"供应商添加成功\",\"success\":true}"}
+2025-07-08 22:14:16,975 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:255 -> 供应商企业名称验证通过: 创汇科技有限公司
+2025-07-08 22:14:16,984 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:265 -> 联系人验证通过: 卢兵
+2025-07-08 22:14:17,004 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:17,011 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:17,017 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:17,024 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:17,028 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:17,032 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:17,036 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:17,042 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:17,046 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:17,050 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:17,052 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:23,381 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:23,412 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:23,424 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:23,436 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:23,438 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:23,439 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdSupController.do
+2025-07-08 22:14:23,439 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:23,439 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 28441, 'zhongWenQch': '创汇科技有限公司', 'diZhi': '湖南省合肥县静安武汉路b座 906831', 'zhuLianXiRen': '高婷', 'dianHua': '', 'shouji': '15876418005', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 22:14:23,459 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:237 -> 添加供应商响应: {"success":true,"msg":"供应商添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"供应商添加成功\",\"success\":true}"}
+2025-07-08 22:14:23,470 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:255 -> 供应商企业名称验证通过: 创汇科技有限公司
+2025-07-08 22:14:23,481 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:265 -> 联系人验证通过: 高婷
+2025-07-08 22:14:23,502 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:23,509 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:23,516 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:23,523 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:23,527 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:23,532 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:23,535 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:23,540 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:23,546 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:23,551 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:23,551 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:24,897 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:24,924 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:24,936 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:24,948 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:24,949 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:24,950 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdSupController.do
+2025-07-08 22:14:24,950 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:24,950 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 51609, 'zhongWenQch': '创汇科技有限公司', 'diZhi': '湖北省兴城市新城上海路I座 714912', 'zhuLianXiRen': '张秀梅', 'dianHua': '', 'shouji': '18776026835', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 22:14:24,968 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:237 -> 添加供应商响应: {"success":true,"msg":"供应商添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"供应商添加成功\",\"success\":true}"}
+2025-07-08 22:14:24,979 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:255 -> 供应商企业名称验证通过: 创汇科技有限公司
+2025-07-08 22:14:24,990 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:265 -> 联系人验证通过: 张秀梅
+2025-07-08 22:14:25,014 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:25,021 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:25,029 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:25,039 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:25,045 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:25,049 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:25,054 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:25,061 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:25,067 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:25,072 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:25,073 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:26,857 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:26,884 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:26,894 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:26,906 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:26,908 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:26,908 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdSupController.do
+2025-07-08 22:14:26,908 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:26,909 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 77893, 'zhongWenQch': '创汇科技有限公司', 'diZhi': '宁夏回族自治区欢市清河南宁路A座 914966', 'zhuLianXiRen': '李建华', 'dianHua': '', 'shouji': '13215148433', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 22:14:26,928 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:237 -> 添加供应商响应: {"success":true,"msg":"供应商添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"供应商添加成功\",\"success\":true}"}
+2025-07-08 22:14:26,940 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:255 -> 供应商企业名称验证通过: 创汇科技有限公司
+2025-07-08 22:14:26,957 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:265 -> 联系人验证通过: 李建华
+2025-07-08 22:14:26,980 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:26,988 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:26,995 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:27,002 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:27,010 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:27,014 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:27,019 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:27,026 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:27,034 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:27,040 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:27,041 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:30,867 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:30,889 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:30,900 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:30,911 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:30,913 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:30,913 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-08 22:14:30,913 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:30,913 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': '10495', 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': 98, 'shpBianMa': 99857, 'shpMingCheng': '1回复橘子', 'shlDanWei': '箱', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-08 22:14:30,937 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:326 -> 添加商品响应: {"success":true,"msg":"商品信息添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"商品信息添加成功\",\"success\":true}"}
+2025-07-08 22:14:30,950 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:345 -> 商品价格验证通过: 98
+2025-07-08 22:14:31,721 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:355 -> 所属客户验证通过: 10495
+2025-07-08 22:14:31,748 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:31,761 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:31,768 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:31,775 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:31,779 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:31,785 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:31,789 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:31,794 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:31,800 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:31,805 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:31,806 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:34,365 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:34,387 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:34,397 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:34,408 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:34,410 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:34,410 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-08 22:14:34,410 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:34,410 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': '10495', 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': 21, 'shpBianMa': 57583, 'shpMingCheng': '8要求橘子', 'shlDanWei': '箱', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-08 22:14:34,435 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:326 -> 添加商品响应: {"success":true,"msg":"商品信息添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"商品信息添加成功\",\"success\":true}"}
+2025-07-08 22:14:34,446 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:345 -> 商品价格验证通过: 21
+2025-07-08 22:14:34,456 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:355 -> 所属客户验证通过: 10495
+2025-07-08 22:14:34,479 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:34,487 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:34,493 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:34,501 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:34,506 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:34,510 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:34,514 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:34,522 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:34,528 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:34,538 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:34,539 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:40,741 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:40,770 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:41,530 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:41,541 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:41,543 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:41,543 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-08 22:14:41,543 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:41,543 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': '10495', 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': 11, 'shpBianMa': 35848, 'shpMingCheng': '3如何橘子', 'shlDanWei': '箱', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-08 22:14:41,562 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:326 -> 添加商品响应: {"success":true,"msg":"商品信息添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"商品信息添加成功\",\"success\":true}"}
+2025-07-08 22:14:41,574 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:345 -> 商品价格验证通过: 11
+2025-07-08 22:14:41,583 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:355 -> 所属客户验证通过: 001
+2025-07-08 22:14:41,602 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:41,611 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:41,619 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:41,626 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:41,632 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:41,636 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:41,641 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:41,647 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:41,653 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:41,659 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:41,660 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:44,204 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:35 -> ===== 测试准备开始 =====
+2025-07-08 22:14:44,226 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 cus 表数据到 md_cus_back
+2025-07-08 22:14:44,237 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 sup 表数据到 md_sup_back
+2025-07-08 22:14:44,248 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:50 -> 成功备份 goods 表数据到 md_goods_back
+2025-07-08 22:14:44,250 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:44,250 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-08 22:14:44,250 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:44,251 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doAdd': '', 'id': '', 'suoShuKeHu': '10495', 'cfWenCeng': '常温', 'chpShuXing': '整体计重', 'gaoDanPin': 10, 'shpBianMa': 79778, 'shpMingCheng': '9只要橘子', 'shlDanWei': '箱', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '400'}
+2025-07-08 22:14:44,270 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:326 -> 添加商品响应: {"success":true,"msg":"商品信息添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"商品信息添加成功\",\"success\":true}"}
+2025-07-08 22:14:44,283 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:345 -> 商品价格验证通过: 10
+2025-07-08 22:14:44,293 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:355 -> 所属客户验证通过: 056200
+2025-07-08 22:14:44,314 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:62 -> ===== 测试清理开始 =====
+2025-07-08 22:14:44,320 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_cus 数据
+2025-07-08 22:14:44,328 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_sup 数据
+2025-07-08 22:14:44,334 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:74 -> 成功清空表 md_goods 数据
+2025-07-08 22:14:44,338 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_cus_back 还原 cus 表数据
+2025-07-08 22:14:44,342 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_sup_back 还原 sup 表数据
+2025-07-08 22:14:44,346 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:83 -> 成功从 md_goods_back 还原 goods 表数据
+2025-07-08 22:14:44,354 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_cus_back
+2025-07-08 22:14:44,360 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_sup_back
+2025-07-08 22:14:44,366 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:92 -> 成功删除临时表 md_goods_back
+2025-07-08 22:14:44,368 -> root -> INFO ->test_add_basicdata.py--test_add_basicdata:102 -> 数据库连接已关闭
+2025-07-08 22:14:44,385 -> root -> INFO ->test_appuser.py--test_appuser:27 -> 测试执行前
+2025-07-08 22:14:44,395 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:44,395 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmsAppUserController.do
+2025-07-08 22:14:44,395 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:44,396 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'id': '', 'createName': '', 'createBy': '', 'createDate': '', 'updateName': '', 'updateBy': '', 'updateDate': '', 'sysOrgCode': '', 'sysCompanyCode': '', 'query1': '', 'query2': '', 'query3': '', 'query4': '', 'query5': '', 'query6': '', 'doAdd': '', 'appuserCode': '伍艳', 'approleCode': '002'}
+2025-07-08 22:14:44,412 -> root -> INFO ->test_appuser.py--test_appuser:78 -> 查询角色信息列表:
+2025-07-08 22:14:44,416 -> root -> INFO ->test_appuser.py--test_appuser:35 -> 测试执行后
+2025-07-08 22:14:45,965 -> root -> INFO ->test_appuser.py--test_appuser:27 -> 测试执行前
+2025-07-08 22:14:45,976 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:45,977 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmsAppUserController.do
+2025-07-08 22:14:45,977 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:45,977 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doUpdate': '', 'id': 'ff80808197d85d4c0197ea639761016a', 'createName': '管理员', 'createBy': 'admin', 'createDate': '2025-07-03 20:33:02.0', 'updateName': '', 'updateBy': '', 'updateDate': '', 'sysOrgCode': 'A05', 'sysCompanyCode': 'A05', 'query1': '', 'query2': '', 'query3': '', 'query4': '', 'query5': '', 'query6': '', 'appuserCode': '伍艳', 'approleCode': '002'}
+2025-07-08 22:14:45,995 -> root -> INFO ->test_appuser.py--test_appuser:123 -> 编辑角色信息列表:
+2025-07-08 22:14:45,996 -> root -> INFO ->test_appuser.py--test_appuser:35 -> 测试执行后
+2025-07-08 22:14:47,537 -> root -> INFO ->test_appuser.py--test_appuser:27 -> 测试执行前
+2025-07-08 22:14:47,549 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:47,549 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmsAppUserController.do
+2025-07-08 22:14:47,549 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:47,549 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'doDel': '', 'id': 'ff80808197d85d4c0197ea639761016a'}
+2025-07-08 22:14:47,572 -> root -> INFO ->test_appuser.py--test_appuser:143 -> 删除用户信息:
+2025-07-08 22:14:48,334 -> root -> INFO ->test_appuser.py--test_appuser:148 -> {'success': True, 'msg': 'APP角色分配 删除成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"APP角色分配 删除成功","success":true}'}
+2025-07-08 22:14:48,339 -> root -> INFO ->test_appuser.py--test_appuser:35 -> 测试执行后
+2025-07-08 22:14:49,884 -> root -> INFO ->test_business_add_location.py--test_business_add_location:23 -> ===== 测试方法开始 =====
+2025-07-08 22:14:49,922 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:49,923 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-08 22:14:49,923 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:49,923 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 'zbn', 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': 'zbn有限公司', 'zhuJiMa': '123', 'yingYeZhiZhao': '456', 'diZhi': '南口南大街', 'zhuLianXiRen': '李四', 'shouJi': '987654321', 'emaildiZhi': '26111117@qq.com', 'zhuLianXiRen1': '15995175335', 'dianHua1': '15995175335'}
+2025-07-08 22:14:49,942 -> root -> INFO ->test_business_add_location.py--test_business_add_location:101 -> 添加客户响应: {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-08 22:14:50,037 -> root -> INFO ->test_business_add_location.py--test_business_add_location:34 -> ===== 测试方法结束 =====
+2025-07-08 22:14:50,055 -> root -> INFO ->test_business_add_location.py--test_business_add_location:23 -> ===== 测试方法开始 =====
+2025-07-08 22:14:50,087 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:50,088 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:14:50,088 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:50,088 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_store', 'store_code': 'lll', 'store_name': 'lll', 'store_text': '日用'}
+2025-07-08 22:14:50,136 -> root -> INFO ->test_business_add_location.py--test_business_add_location:154 -> 添加仓库响应: {"success":true,"msg":"业务提交成功","obj":{"store_code":"lll","create_by":"admin","sys_company_code":"A05","sys_org_code":"A05","store_text":"日用","store_name":"lll","id":"ff80808197e330870197ea63ada90024","create_date":1751984090000,"create_name":"管理员"},"attributes":null,"jsonStr":"{\"msg\":\"业务提交成功\",\"success\":true,\"obj\":{\"store_code\":\"lll\",\"create_by\":\"admin\",\"sys_company_code\":\"A05\",\"sys_org_code\":\"A05\",\"store_text\":\"日用\",\"store_name\":\"lll\",\"id\":\"ff80808197e330870197ea63ada90024\",\"create_date\":1751984090000,\"create_name\":\"管理员\"}}"}
+2025-07-08 22:14:50,222 -> root -> INFO ->test_business_add_location.py--test_business_add_location:34 -> ===== 测试方法结束 =====
+2025-07-08 22:14:50,240 -> root -> INFO ->test_business_add_location.py--test_business_add_location:23 -> ===== 测试方法开始 =====
+2025-07-08 22:14:50,273 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:50,273 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdBinController.do?doAdd
+2025-07-08 22:14:50,273 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:50,273 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'binStore': 'lll', 'suoShuKeHu': 'zbn', 'kuWeiBianMa': '258', 'kuWeiTiaoMa': '852', 'kuWeiLeiXing': '良品区', 'kuWeiShuXing': '恒温', 'shangJiaCiXu': '159', 'quHuoCiXu': '951', 'tingYong': 'N'}
+2025-07-08 22:14:50,292 -> root -> INFO ->test_business_add_location.py--test_business_add_location:211 -> 录入储位响应: {"success":true,"msg":"仓位定义添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"仓位定义添加成功\",\"success\":true}"}
+2025-07-08 22:14:50,376 -> root -> INFO ->test_business_add_location.py--test_business_add_location:34 -> ===== 测试方法结束 =====
+2025-07-08 22:14:57,193 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:14:57,205 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:57,205 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:14:57,206 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:57,206 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_com_type', 'com_type_code': 'wwp', 'com_type_name': 'wwp'}
+2025-07-08 22:14:57,213 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:88 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:14:57,214 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:90 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:14:57,252 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:14:59,566 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:14:59,578 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:14:59,578 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:14:59,579 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:14:59,579 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_com_type', 'com_type_code': 'wwp', 'com_type_name': 'wwp'}
+2025-07-08 22:14:59,587 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:88 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:14:59,587 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:90 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:14:59,616 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:02,927 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:02,939 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:15:02,939 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:02,939 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:15:02,939 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_com_type', 'com_type_code': 'wwp', 'com_type_name': 'wwp'}
+2025-07-08 22:15:02,947 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:88 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:02,948 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:90 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:15:02,969 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:05,613 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:05,630 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:15:05,631 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:05,631 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:15:05,631 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_com_type', 'com_type_code': 'wwp', 'com_type_name': 'wwp'}
+2025-07-08 22:15:05,638 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:88 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:05,638 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:90 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:15:05,662 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:06,445 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:06,458 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:145 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:06,469 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:13,710 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:13,722 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:145 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:13,734 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:16,106 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:16,120 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:145 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:16,204 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:20,281 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:20,293 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:145 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:20,307 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:20,324 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:20,335 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:201 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:20,348 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:21,366 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:21,377 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:201 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:21,390 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:25,005 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:25,019 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:201 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:25,033 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:27,014 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:27,024 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:201 -> 测试用例执行失败: 前置条件失败: 企业编码未生成
+2025-07-08 22:15:27,038 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:27,815 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:27,826 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:15:27,827 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:27,827 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:15:27,827 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_store', 'store_code': '711', 'store_name': '711'}
+2025-07-08 22:15:27,835 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:257 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:27,835 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:259 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:15:27,857 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:31,264 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:31,275 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:15:31,276 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:31,276 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:15:31,277 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_store', 'store_code': '711', 'store_name': '711'}
+2025-07-08 22:15:31,286 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:257 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:31,286 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:259 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:15:31,312 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:33,092 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:33,103 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:15:33,103 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:33,103 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:15:33,103 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_store', 'store_code': '711', 'store_name': '711'}
+2025-07-08 22:15:33,111 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:257 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:33,111 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:259 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:15:33,134 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:37,201 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:37,227 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:15:37,227 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:37,228 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:15:37,228 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'tableName': 'ba_store', 'store_code': '711', 'store_name': '711'}
+2025-07-08 22:15:37,238 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:257 -> 测试用例执行失败: 404 Client Error: Not Found for url: http://10.59.9.32/cgFormBuildController.do?saveOrUpdate
+2025-07-08 22:15:37,239 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:259 -> 响应内容: <html><head><title>Apache Tomcat/7.0.63 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 404 - /cgFormBuildController.do</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>/cgFormBuildController.do</u></p><p><b>description</b> <u>The requested resource is not available.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.63</h3></body></html>
+2025-07-08 22:15:37,268 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:49,504 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:49,515 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:315 -> 测试用例执行失败: 前置条件失败: 缺少必要的编码信息
+2025-07-08 22:15:49,528 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:53,604 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:53,614 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:315 -> 测试用例执行失败: 前置条件失败: 缺少必要的编码信息
+2025-07-08 22:15:53,625 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:15:54,878 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:15:54,890 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:315 -> 测试用例执行失败: 前置条件失败: 缺少必要的编码信息
+2025-07-08 22:15:54,903 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:16:02,040 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:16:02,055 -> root -> ERROR ->test_enter_cross_docking.py--test_enter_cross_docking:315 -> 测试用例执行失败: 前置条件失败: 缺少必要的编码信息
+2025-07-08 22:16:02,069 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:16:03,671 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:19 -> 测试执行前
+2025-07-08 22:16:03,729 -> root -> INFO ->test_enter_cross_docking.py--test_enter_cross_docking:27 -> 测试执行后
+2025-07-08 22:16:03,995 -> root -> INFO ->test_return_shipping.py--test_return_shipping:31 -> ===== 测试类初始化开始 =====
+2025-07-08 22:16:04,059 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:04,060 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-08 22:16:04,060 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:04,061 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': '37879', 'keHuBianMa': '周桂香', 'keHuShuXing': '90459', 'keHuZhuangTai': '42346', 'zhongWenQch': '周桂香'}
+2025-07-08 22:16:04,094 -> root -> INFO ->test_return_shipping.py--test_return_shipping:109 -> 接口响应: {"success":true,"msg":"客户添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"客户添加成功\",\"success\":true}"}
+2025-07-08 22:16:04,173 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:04,173 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:04,174 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:04,174 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '周桂香-周桂香', 'cfWenCeng': '恒温', 'chpShuXing': '日用', 'gaoDanPin': 12, 'shpBianMa': '999999', 'shpMingCheng': '陈桂香', 'shlDanWei': '个'}
+2025-07-08 22:16:04,192 -> root -> INFO ->test_return_shipping.py--test_return_shipping:156 -> 接口响应: {"success":true,"msg":"商品信息添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"商品信息添加成功\",\"success\":true}"}
+2025-07-08 22:16:04,229 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:04,229 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:16:04,230 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:04,230 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '周桂香', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': '23786764312121', 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': '123456', 'wmImNoticeIList[0].goodsCode': '999999-陈桂香-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-08 22:16:04,298 -> root -> INFO ->test_return_shipping.py--test_return_shipping:208 -> 接口响应: {"success":true,"msg":"进货通知添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"进货通知添加成功\",\"success\":true}"}
+2025-07-08 22:16:04,322 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:04,322 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:16:04,323 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:04,324 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '周桂香', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': '23786764312121', 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': '123456', 'wmImNoticeIList[0].goodsCode': '999999-陈桂香-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 22:16:04,356 -> root -> INFO ->test_return_shipping.py--test_return_shipping:251 -> 接口响应: {"success":true,"msg":"进货通知添加成功","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"进货通知添加成功\",\"success\":true}"}
+2025-07-08 22:16:04,368 -> root -> INFO ->test_return_shipping.py--test_return_shipping:52 -> ===== 测试类清理开始 =====
+2025-07-08 22:16:04,473 -> root -> INFO ->test_return_shipping.py--test_return_shipping:72 -> ===== 测试类清理完成 =====
+2025-07-08 22:16:04,488 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:04,515 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:04,515 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-08 22:16:04,516 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:04,516 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': '夏建', 'keHuBianMa': '66889923666', 'keHuShuXing': 1213, 'keHuZhuangTai': 455262, 'zhongWenQch': 'huyaoyao6666'}
+2025-07-08 22:16:04,583 -> root -> INFO ->test_stock_wms.py--test_stock_wms:79 -> 查询客户信息列表:
+2025-07-08 22:16:04,584 -> root -> INFO ->test_stock_wms.py--test_stock_wms:82 -> ****************{'success': True, 'msg': '客户添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"客户添加成功","success":true}'}**************
+2025-07-08 22:16:04,587 -> root -> INFO ->test_stock_wms.py--test_stock_wms:86 -> **************(('66889923666',),)*********
+2025-07-08 22:16:04,611 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:05,795 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:05,835 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:05,836 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-08 22:16:05,836 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:05,836 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': '史秀荣', 'keHuBianMa': '66889923666', 'keHuShuXing': 1213, 'keHuZhuangTai': 455262, 'zhongWenQch': 'huyaoyao6666'}
+2025-07-08 22:16:05,854 -> root -> INFO ->test_stock_wms.py--test_stock_wms:79 -> 查询客户信息列表:
+2025-07-08 22:16:05,855 -> root -> INFO ->test_stock_wms.py--test_stock_wms:82 -> ****************{'success': True, 'msg': '客户添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"客户添加成功","success":true}'}**************
+2025-07-08 22:16:05,858 -> root -> INFO ->test_stock_wms.py--test_stock_wms:86 -> **************(('66889923666',),)*********
+2025-07-08 22:16:05,883 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:06,921 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:06,945 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:06,946 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-08 22:16:06,946 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:06,946 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': '景健', 'keHuBianMa': '66889923666', 'keHuShuXing': 1213, 'keHuZhuangTai': 455262, 'zhongWenQch': 'huyaoyao6666'}
+2025-07-08 22:16:06,964 -> root -> INFO ->test_stock_wms.py--test_stock_wms:79 -> 查询客户信息列表:
+2025-07-08 22:16:06,965 -> root -> INFO ->test_stock_wms.py--test_stock_wms:82 -> ****************{'success': True, 'msg': '客户添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"客户添加成功","success":true}'}**************
+2025-07-08 22:16:06,967 -> root -> INFO ->test_stock_wms.py--test_stock_wms:86 -> **************(('66889923666',),)*********
+2025-07-08 22:16:06,987 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:08,027 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:08,062 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:08,063 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdCusController.do?doAdd
+2025-07-08 22:16:08,063 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:08,063 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'xingYeFenLei': '方慧', 'keHuBianMa': '66889923666', 'keHuShuXing': 1213, 'keHuZhuangTai': 455262, 'zhongWenQch': 'huyaoyao6666'}
+2025-07-08 22:16:08,081 -> root -> INFO ->test_stock_wms.py--test_stock_wms:79 -> 查询客户信息列表:
+2025-07-08 22:16:08,082 -> root -> INFO ->test_stock_wms.py--test_stock_wms:82 -> ****************{'success': True, 'msg': '客户添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"客户添加成功","success":true}'}**************
+2025-07-08 22:16:08,084 -> root -> INFO ->test_stock_wms.py--test_stock_wms:86 -> **************(('66889923666',),)*********
+2025-07-08 22:16:08,107 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:08,146 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:08,174 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:08,174 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:08,174 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:08,174 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '66889923666-huyaoyao6666', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': 10.9, 'shpBianMa': 3234567654123, 'shpMingCheng': '仙人掌', 'shlDanWei': '个', 'jfShpLei': 10, 'chlKongZhi': 'N', 'chlShl': 1}
+2025-07-08 22:16:08,194 -> root -> INFO ->test_stock_wms.py--test_stock_wms:135 -> 查询商品信息列表:
+2025-07-08 22:16:08,194 -> root -> INFO ->test_stock_wms.py--test_stock_wms:138 -> ****************{'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}**************
+2025-07-08 22:16:08,196 -> root -> INFO ->test_stock_wms.py--test_stock_wms:142 -> **************(('仙人掌',),)*********
+2025-07-08 22:16:08,220 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:09,258 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:09,283 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:09,284 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:09,284 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:09,284 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '66889923666-huyaoyao6666', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': 10.9, 'shpBianMa': 3234567654123, 'shpMingCheng': '仙人掌', 'shlDanWei': '个', 'jfShpLei': 10, 'chlKongZhi': 'N', 'chlShl': 1}
+2025-07-08 22:16:09,303 -> root -> INFO ->test_stock_wms.py--test_stock_wms:135 -> 查询商品信息列表:
+2025-07-08 22:16:09,303 -> root -> INFO ->test_stock_wms.py--test_stock_wms:138 -> ****************{'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}**************
+2025-07-08 22:16:09,306 -> root -> INFO ->test_stock_wms.py--test_stock_wms:142 -> **************(('仙人掌',),)*********
+2025-07-08 22:16:09,334 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:11,907 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:11,941 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:11,941 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:11,941 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:11,941 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '66889923666-huyaoyao6666', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': 10.9, 'shpBianMa': 3234567654123, 'shpMingCheng': '仙人掌', 'shlDanWei': '个', 'jfShpLei': 10, 'chlKongZhi': 'N', 'chlShl': 1}
+2025-07-08 22:16:11,962 -> root -> INFO ->test_stock_wms.py--test_stock_wms:135 -> 查询商品信息列表:
+2025-07-08 22:16:11,962 -> root -> INFO ->test_stock_wms.py--test_stock_wms:138 -> ****************{'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}**************
+2025-07-08 22:16:11,964 -> root -> INFO ->test_stock_wms.py--test_stock_wms:142 -> **************(('仙人掌',),)*********
+2025-07-08 22:16:11,986 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:21,610 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:21,639 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:21,639 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:21,639 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:21,639 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '66889923666-huyaoyao6666', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': 10.9, 'shpBianMa': 3234567654123, 'shpMingCheng': '仙人掌', 'shlDanWei': '个', 'jfShpLei': 10, 'chlKongZhi': 'N', 'chlShl': 1}
+2025-07-08 22:16:21,659 -> root -> INFO ->test_stock_wms.py--test_stock_wms:135 -> 查询商品信息列表:
+2025-07-08 22:16:21,659 -> root -> INFO ->test_stock_wms.py--test_stock_wms:138 -> ****************{'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}**************
+2025-07-08 22:16:21,662 -> root -> INFO ->test_stock_wms.py--test_stock_wms:142 -> **************(('仙人掌',),)*********
+2025-07-08 22:16:21,685 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:21,726 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:21,762 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:21,763 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:16:21,763 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:21,763 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-08 22:16:21,795 -> root -> INFO ->test_stock_wms.py--test_stock_wms:188 -> 查询客户进货信息列表:
+2025-07-08 22:16:21,795 -> root -> INFO ->test_stock_wms.py--test_stock_wms:191 -> ****************{'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}**************
+2025-07-08 22:16:21,861 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:23,246 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:23,724 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:23,725 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:16:23,725 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:23,725 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-08 22:16:23,808 -> root -> INFO ->test_stock_wms.py--test_stock_wms:188 -> 查询客户进货信息列表:
+2025-07-08 22:16:23,809 -> root -> INFO ->test_stock_wms.py--test_stock_wms:191 -> ****************{'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}**************
+2025-07-08 22:16:23,833 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:24,872 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:24,896 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:24,896 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:16:24,896 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:24,897 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-08 22:16:24,926 -> root -> INFO ->test_stock_wms.py--test_stock_wms:188 -> 查询客户进货信息列表:
+2025-07-08 22:16:24,927 -> root -> INFO ->test_stock_wms.py--test_stock_wms:191 -> ****************{'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}**************
+2025-07-08 22:16:24,942 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:25,976 -> root -> INFO ->test_stock_wms.py--test_stock_wms:24 -> 测试执行前
+2025-07-08 22:16:26,001 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:26,002 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:16:26,002 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:26,002 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-08 22:16:26,036 -> root -> INFO ->test_stock_wms.py--test_stock_wms:188 -> 查询客户进货信息列表:
+2025-07-08 22:16:26,036 -> root -> INFO ->test_stock_wms.py--test_stock_wms:191 -> ****************{'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}**************
+2025-07-08 22:16:26,054 -> root -> INFO ->test_stock_wms.py--test_stock_wms:37 -> 测试执行后
+2025-07-08 22:16:26,088 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:26,100 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:26,101 -> root -> ERROR ->test_storage.py--test_storage:109 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:26,101 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:26,101 -> root -> ERROR ->test_storage.py--test_storage:116 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:26,114 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:29,500 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:29,512 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:29,512 -> root -> ERROR ->test_storage.py--test_storage:109 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:29,513 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:29,513 -> root -> ERROR ->test_storage.py--test_storage:116 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:29,528 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:36,635 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:36,648 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:36,648 -> root -> ERROR ->test_storage.py--test_storage:109 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:36,649 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:36,649 -> root -> ERROR ->test_storage.py--test_storage:116 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:36,660 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:37,677 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:37,698 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,698 -> root -> ERROR ->test_storage.py--test_storage:109 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,698 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,699 -> root -> ERROR ->test_storage.py--test_storage:116 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,713 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:37,730 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:37,742 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,743 -> root -> ERROR ->test_storage.py--test_storage:171 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,743 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,743 -> root -> ERROR ->test_storage.py--test_storage:178 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:37,757 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:38,774 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:38,789 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:38,789 -> root -> ERROR ->test_storage.py--test_storage:171 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:38,790 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:38,790 -> root -> ERROR ->test_storage.py--test_storage:178 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:38,803 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:39,821 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:39,831 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:39,832 -> root -> ERROR ->test_storage.py--test_storage:171 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:39,832 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:39,832 -> root -> ERROR ->test_storage.py--test_storage:178 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:39,842 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:40,857 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:40,868 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:40,869 -> root -> ERROR ->test_storage.py--test_storage:171 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:40,869 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:40,869 -> root -> ERROR ->test_storage.py--test_storage:178 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:40,883 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:42,430 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:42,645 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:42,645 -> root -> ERROR ->test_storage.py--test_storage:217 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:42,646 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:42,646 -> root -> ERROR ->test_storage.py--test_storage:224 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:42,657 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:44,938 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:44,954 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:44,954 -> root -> ERROR ->test_storage.py--test_storage:217 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:44,955 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:44,955 -> root -> ERROR ->test_storage.py--test_storage:224 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:44,968 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:52,533 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:52,558 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:52,559 -> root -> ERROR ->test_storage.py--test_storage:217 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:52,559 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:52,560 -> root -> ERROR ->test_storage.py--test_storage:224 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:52,575 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:55,879 -> root -> INFO ->test_storage.py--test_storage:22 -> ===== 测试方法开始 =====
+2025-07-08 22:16:55,905 -> root -> ERROR ->test_storage.py--test_storage:45 -> 备份表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:55,906 -> root -> ERROR ->test_storage.py--test_storage:217 -> 测试失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:55,906 -> root -> ERROR ->test_storage.py--test_storage:58 -> 恢复表失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:55,907 -> root -> ERROR ->test_storage.py--test_storage:224 -> 数据恢复失败: 'PyMySql' object has no attribute 'run_table'
+2025-07-08 22:16:55,929 -> root -> INFO ->test_storage.py--test_storage:34 -> ===== 测试方法结束 =====
+2025-07-08 22:16:55,948 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:16:56,008 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:56,009 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:56,009 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:56,010 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 22:16:56,041 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:98 -> 添加商品
+2025-07-08 22:16:56,042 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:101 -> {'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}
+2025-07-08 22:16:56,079 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:117 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:16:56,098 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:16:57,464 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:16:57,622 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:57,623 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:57,624 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:57,624 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 22:16:57,650 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:98 -> 添加商品
+2025-07-08 22:16:57,651 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:101 -> {'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}
+2025-07-08 22:16:57,703 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:117 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:16:57,855 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:16:59,513 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:16:59,745 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:16:59,745 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:16:59,746 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:16:59,746 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 22:16:59,771 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:98 -> 添加商品
+2025-07-08 22:16:59,772 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:101 -> {'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}
+2025-07-08 22:16:59,847 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:117 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:16:59,869 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:00,931 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:01,020 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:01,020 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:17:01,020 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:01,021 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 22:17:01,041 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:98 -> 添加商品
+2025-07-08 22:17:01,041 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:101 -> {'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}
+2025-07-08 22:17:01,081 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:117 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:01,096 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:01,157 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:01,189 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:01,189 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:17:01,190 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:01,190 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': '小瓜', 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 22:17:01,250 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:169 -> 其他入库
+2025-07-08 22:17:01,251 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:172 -> {'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}
+2025-07-08 22:17:01,290 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:190 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:01,305 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:14,479 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:14,512 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:14,513 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:17:14,513 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:14,513 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': '小瓜', 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 22:17:14,545 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:169 -> 其他入库
+2025-07-08 22:17:14,545 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:172 -> {'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}
+2025-07-08 22:17:14,567 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:190 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:14,576 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:15,623 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:15,652 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:15,652 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:17:15,652 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:15,653 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': '小瓜', 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 22:17:15,683 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:169 -> 其他入库
+2025-07-08 22:17:15,684 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:172 -> {'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}
+2025-07-08 22:17:15,703 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:190 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:15,713 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:16,758 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:16,787 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:16,788 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:17:16,788 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:16,788 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': '小瓜', 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 22:17:16,822 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:169 -> 其他入库
+2025-07-08 22:17:16,822 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:172 -> {'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}
+2025-07-08 22:17:16,843 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:190 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:16,852 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:16,898 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:16,924 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:16,925 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-08 22:17:16,925 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:16,925 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'imNoticeItem': 'ff80808197d85d4c0197ea65eab701b3', 'binSta': 'N', 'imNoticeId': 'QTRK20250708-0006', 'goodsId': '小瓜', 'qmOkQuaty': '5000', 'qmOkQuat': '5000', 'itemText': '良品', 'tinId': 'A'}
+2025-07-08 22:17:16,940 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:236 -> 批量收货
+2025-07-08 22:17:16,940 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:238 -> {"success":false,"msg":"收货通知不存在","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"收货通知不存在\",\"success\":false}"}
+2025-07-08 22:17:16,940 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:247 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:16,951 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:18,028 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:18,055 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:18,055 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-08 22:17:18,055 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:18,056 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'imNoticeItem': 'ff80808197d85d4c0197ea65eab701b3', 'binSta': 'N', 'imNoticeId': 'QTRK20250708-0006', 'goodsId': '小瓜', 'qmOkQuaty': '5000', 'qmOkQuat': '5000', 'itemText': '良品', 'tinId': 'A'}
+2025-07-08 22:17:18,070 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:236 -> 批量收货
+2025-07-08 22:17:18,070 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:238 -> {"success":false,"msg":"收货通知不存在","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"收货通知不存在\",\"success\":false}"}
+2025-07-08 22:17:18,072 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:247 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:18,084 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:25,405 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:25,446 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:25,447 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-08 22:17:25,447 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:25,448 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'imNoticeItem': 'ff80808197d85d4c0197ea65eab701b3', 'binSta': 'N', 'imNoticeId': 'QTRK20250708-0006', 'goodsId': '小瓜', 'qmOkQuaty': '5000', 'qmOkQuat': '5000', 'itemText': '良品', 'tinId': 'A'}
+2025-07-08 22:17:25,468 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:236 -> 批量收货
+2025-07-08 22:17:25,468 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:238 -> {"success":false,"msg":"收货通知不存在","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"收货通知不存在\",\"success\":false}"}
+2025-07-08 22:17:25,469 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:247 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:25,483 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:29,791 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:25 -> 测试执行前
+2025-07-08 22:17:29,842 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:29,843 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-08 22:17:29,843 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:29,844 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'imNoticeItem': 'ff80808197d85d4c0197ea65eab701b3', 'binSta': 'N', 'imNoticeId': 'QTRK20250708-0006', 'goodsId': '小瓜', 'qmOkQuaty': '5000', 'qmOkQuat': '5000', 'itemText': '良品', 'tinId': 'A'}
+2025-07-08 22:17:29,859 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:236 -> 批量收货
+2025-07-08 22:17:29,860 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:238 -> {"success":false,"msg":"收货通知不存在","obj":null,"attributes":null,"jsonStr":"{\"msg\":\"收货通知不存在\",\"success\":false}"}
+2025-07-08 22:17:29,860 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:247 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:29,873 -> root -> INFO ->test_wms_acceptance.py--test_wms_acceptance:39 -> 测试执行后
+2025-07-08 22:17:29,924 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:23 -> 测试执行前 - 开始初始化
+2025-07-08 22:17:29,953 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:30 -> 测试执行前 - 初始化完成
+2025-07-08 22:17:29,955 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:29,956 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-08 22:17:29,956 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:29,956 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 22:17:29,975 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:103 -> 添加商品
+2025-07-08 22:17:29,975 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:106 -> 接口返回: {'success': True, 'msg': '商品信息添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"商品信息添加成功","success":true}'}
+2025-07-08 22:17:29,996 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:122 -> 所有断言执行完毕，汇总结果
+2025-07-08 22:17:29,997 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:38 -> 测试执行后 - 开始清理
+2025-07-08 22:17:30,029 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:57 -> 测试执行后 - 数据恢复完成
+2025-07-08 22:17:30,048 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:23 -> 测试执行前 - 开始初始化
+2025-07-08 22:17:30,074 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:30 -> 测试执行前 - 初始化完成
+2025-07-08 22:17:30,075 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-07-08 22:17:30,076 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-08 22:17:30,076 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5CCC1D40A3115CCFB780121965A5B299; JEECGINDEXSTYLE=ace; ZINDEXNUMBER=1990'}
+2025-07-08 22:17:30,076 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': '小瓜', 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 22:17:30,112 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:165 -> 其他入库
+2025-07-08 22:17:30,112 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:168 -> 接口返回: {'success': True, 'msg': '进货通知添加成功', 'obj': None, 'attributes': None, 'jsonStr': '{"msg":"进货通知添加成功","success":true}'}
+2025-07-08 22:17:30,113 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:38 -> 测试执行后 - 开始清理
+2025-07-08 22:17:30,145 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:57 -> 测试执行后 - 数据恢复完成
+2025-07-08 22:17:30,160 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:23 -> 测试执行前 - 开始初始化
+2025-07-08 22:17:30,209 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:30 -> 测试执行前 - 初始化完成
+2025-07-08 22:17:30,210 -> root -> ERROR ->test_word_add_edit_delete.py--test_word_add_edit_delete:216 -> 测试用例执行失败: 前置条件未满足: 缺少必要的ID参数
+2025-07-08 22:17:30,221 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:38 -> 测试执行后 - 开始清理
+2025-07-08 22:17:30,256 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:57 -> 测试执行后 - 数据恢复完成
+2025-07-08 22:17:31,274 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:23 -> 测试执行前 - 开始初始化
+2025-07-08 22:17:31,302 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:30 -> 测试执行前 - 初始化完成
+2025-07-08 22:17:31,303 -> root -> ERROR ->test_word_add_edit_delete.py--test_word_add_edit_delete:216 -> 测试用例执行失败: 前置条件未满足: 缺少必要的ID参数
+2025-07-08 22:17:31,312 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:38 -> 测试执行后 - 开始清理
+2025-07-08 22:17:31,343 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:57 -> 测试执行后 - 数据恢复完成
+2025-07-08 22:17:32,359 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:23 -> 测试执行前 - 开始初始化
+2025-07-08 22:17:32,386 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:30 -> 测试执行前 - 初始化完成
+2025-07-08 22:17:32,387 -> root -> ERROR ->test_word_add_edit_delete.py--test_word_add_edit_delete:216 -> 测试用例执行失败: 前置条件未满足: 缺少必要的ID参数
+2025-07-08 22:17:32,394 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:38 -> 测试执行后 - 开始清理
+2025-07-08 22:17:32,426 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:57 -> 测试执行后 - 数据恢复完成
+2025-07-08 22:17:33,441 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:23 -> 测试执行前 - 开始初始化
+2025-07-08 22:17:33,470 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:30 -> 测试执行前 - 初始化完成
+2025-07-08 22:17:33,472 -> root -> ERROR ->test_word_add_edit_delete.py--test_word_add_edit_delete:216 -> 测试用例执行失败: 前置条件未满足: 缺少必要的ID参数
+2025-07-08 22:17:33,478 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:38 -> 测试执行后 - 开始清理
+2025-07-08 22:17:33,511 -> root -> INFO ->test_word_add_edit_delete.py--test_word_add_edit_delete:57 -> 测试执行后 - 数据恢复完成
+2025-07-08 22:17:33,524 -> root -> INFO ->conftest.py--conftest:41 -> 
+测试完成，使用的环境: dev

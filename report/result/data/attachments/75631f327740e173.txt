@@ -1,0 +1,96 @@
+2025-07-11 11:34:15 [INFO] ===== 测试准备开始 =====
+2025-07-11 11:34:15 [INFO] 成功备份 cus 表数据到 md_cus_back
+2025-07-11 11:34:15 [INFO] 成功备份 sup 表数据到 md_sup_back
+2025-07-11 11:34:15 [INFO] 成功备份 goods 表数据到 md_goods_back
+2025-07-11 11:34:15 [INFO] 请求方式：post
+2025-07-11 11:34:15 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:34:15 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:34:15 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 83084, 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': '凌颖信息网络有限公司', 'diZhi': '吉林省西宁市六枝特邯郸街u座 812505', 'zhuLianXiRen': '高云', 'shouJi': '18212408543'}
+2025-07-11 11:34:15 [INFO] 添加客户响应: 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:34:24 [ERROR] 数据库验证失败: 未找到对应的客户编码
+2025-07-11 11:34:24 [ERROR] 测试用例执行失败: 未找到对应的客户编码
+2025-07-11 11:34:24 [INFO] ===== 测试清理开始 =====
+2025-07-11 11:34:24 [INFO] 成功清空表 md_cus 数据
+2025-07-11 11:34:24 [INFO] 成功清空表 md_sup 数据
+2025-07-11 11:34:24 [INFO] 成功清空表 md_goods 数据
+2025-07-11 11:34:24 [INFO] 成功从 md_cus_back 还原 cus 表数据
+2025-07-11 11:34:24 [INFO] 成功从 md_sup_back 还原 sup 表数据
+2025-07-11 11:34:24 [INFO] 成功从 md_goods_back 还原 goods 表数据
+2025-07-11 11:34:24 [INFO] 成功删除临时表 md_cus_back
+2025-07-11 11:34:24 [INFO] 成功删除临时表 md_sup_back
+2025-07-11 11:34:24 [INFO] 成功删除临时表 md_goods_back
+2025-07-11 11:34:24 [INFO] 数据库连接已关闭
+2025-07-11 11:34:30 [INFO] ===== 测试准备开始 =====
+2025-07-11 11:34:30 [INFO] 成功备份 cus 表数据到 md_cus_back
+2025-07-11 11:34:30 [INFO] 成功备份 sup 表数据到 md_sup_back
+2025-07-11 11:34:30 [INFO] 成功备份 goods 表数据到 md_goods_back
+2025-07-11 11:34:30 [INFO] 请求方式：post
+2025-07-11 11:34:30 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:34:30 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:34:30 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'QY_SX_001', 'keHuBianMa': 57873, 'keHuShuXing': '10', 'keHuZhuangTai': '10', 'zhongWenQch': '佳禾信息有限公司', 'diZhi': '江苏省浩市龙潭叶路g座 343313', 'zhuLianXiRen': '王建', 'shouJi': '13903807337'}
+2025-07-11 11:34:30 [INFO] 添加客户响应: 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:34:30 [ERROR] 数据库验证失败: 未找到对应的客户编码
+2025-07-11 11:34:30 [ERROR] 测试用例执行失败: 未找到对应的客户编码
+2025-07-11 11:34:30 [INFO] ===== 测试清理开始 =====
+2025-07-11 11:34:30 [INFO] 成功清空表 md_cus 数据
+2025-07-11 11:34:30 [INFO] 成功清空表 md_sup 数据
+2025-07-11 11:34:30 [INFO] 成功清空表 md_goods 数据
+2025-07-11 11:34:30 [INFO] 成功从 md_cus_back 还原 cus 表数据
+2025-07-11 11:34:30 [INFO] 成功从 md_sup_back 还原 sup 表数据
+2025-07-11 11:34:30 [INFO] 成功从 md_goods_back 还原 goods 表数据
+2025-07-11 11:34:30 [INFO] 成功删除临时表 md_cus_back
+2025-07-11 11:34:30 [INFO] 成功删除临时表 md_sup_back
+2025-07-11 11:34:30 [INFO] 成功删除临时表 md_goods_back
+2025-07-11 11:34:30 [INFO] 数据库连接已关闭

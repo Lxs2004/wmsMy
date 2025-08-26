@@ -1,0 +1,22 @@
+2025-07-11 11:41:10 [INFO] 测试执行前
+2025-07-11 11:41:10 [INFO] 开始测试添加商品
+2025-07-11 11:41:10 [INFO] 成功备份表 md_goods 到 md_goods_backup
+2025-07-11 11:41:10 [INFO] 请求方式：post
+2025-07-11 11:41:10 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-11 11:41:10 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:41:10 [INFO] 请求体值：{'doAdd': '', 'suoShuKeHu': '1001', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '123', 'shpBianMa': '123123', 'shpMingCheng': '止戈的商品', 'shlDanWei': '件', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1'}
+2025-07-11 11:41:10 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:41:10 [INFO] 成功从 md_goods_backup 恢复表 md_goods
+2025-07-11 11:41:10 [INFO] 成功删除备份表 md_goods_backup
+2025-07-11 11:41:10 [INFO] 测试执行后
+2025-07-11 11:41:23 [INFO] 测试执行前
+2025-07-11 11:41:23 [INFO] 开始测试添加商品
+2025-07-11 11:41:23 [INFO] 成功备份表 md_goods 到 md_goods_backup
+2025-07-11 11:41:23 [INFO] 请求方式：post
+2025-07-11 11:41:23 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do
+2025-07-11 11:41:23 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:41:23 [INFO] 请求体值：{'doAdd': '', 'suoShuKeHu': '1001', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '123', 'shpBianMa': '123123', 'shpMingCheng': '止戈的商品', 'shlDanWei': '件', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1'}
+2025-07-11 11:41:23 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:41:23 [INFO] 成功从 md_goods_backup 恢复表 md_goods
+2025-07-11 11:41:23 [INFO] 成功删除备份表 md_goods_backup
+2025-07-11 11:41:23 [INFO] 测试执行后

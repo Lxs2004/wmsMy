@@ -1,0 +1,162 @@
+2025-07-11 11:36:11 [INFO] 测试执行前
+2025-07-11 11:36:11 [INFO] 开始备份数据
+2025-07-11 11:36:11 [INFO] 请求方式：post
+2025-07-11 11:36:11 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:36:11 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:11 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'wwp', 'keHuBianMa': 50174, 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '刘王雷', 'zhuJiMa': '', 'yingYeZhiZhao': '', 'diZhi': '北京', 'zhuLianXiRen': '刘大豆', 'dianHua': '', 'shouJi': '13623679867'}
+2025-07-11 11:36:11 [INFO] 查询客户信息列表:
+2025-07-11 11:36:11 [INFO] 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:36:11 [INFO] 客户编码：50174
+2025-07-11 11:36:12 [INFO] 测试执行后
+2025-07-11 11:36:26 [INFO] 测试执行前
+2025-07-11 11:36:26 [INFO] 开始备份数据
+2025-07-11 11:36:26 [ERROR] 执行SQL失败: CREATE TABLE md_cus_back SELECT * FROM md_cus
+2025-07-11 11:36:26 [ERROR] (1050, "Table 'md_cus_back' already exists")
+2025-07-11 11:36:26 [ERROR] mysql执行失败
+2025-07-11 11:36:26 [ERROR] 执行SQL失败: CREATE TABLE wm_im_notice_h_back SELECT * FROM wm_im_notice_h
+2025-07-11 11:36:26 [ERROR] (1050, "Table 'wm_im_notice_h_back' already exists")
+2025-07-11 11:36:26 [ERROR] mysql执行失败
+2025-07-11 11:36:26 [INFO] 请求方式：post
+2025-07-11 11:36:26 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:36:26 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:26 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'wwp', 'keHuBianMa': 95164, 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '刘李亮', 'zhuJiMa': '', 'yingYeZhiZhao': '', 'diZhi': '北京', 'zhuLianXiRen': '刘大豆', 'dianHua': '', 'shouJi': '13623679867'}
+2025-07-11 11:36:26 [INFO] 查询客户信息列表:
+2025-07-11 11:36:26 [INFO] 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:36:26 [INFO] 客户编码：95164
+2025-07-11 11:36:26 [INFO] 测试执行后
+2025-07-11 11:36:36 [INFO] 测试执行前
+2025-07-11 11:36:36 [INFO] 开始备份数据
+2025-07-11 11:36:36 [ERROR] 执行SQL失败: CREATE TABLE md_cus_back SELECT * FROM md_cus
+2025-07-11 11:36:36 [ERROR] (1050, "Table 'md_cus_back' already exists")
+2025-07-11 11:36:36 [ERROR] mysql执行失败
+2025-07-11 11:36:36 [ERROR] 执行SQL失败: CREATE TABLE wm_im_notice_h_back SELECT * FROM wm_im_notice_h
+2025-07-11 11:36:36 [ERROR] (1050, "Table 'wm_im_notice_h_back' already exists")
+2025-07-11 11:36:36 [ERROR] mysql执行失败
+2025-07-11 11:36:36 [INFO] 请求方式：post
+2025-07-11 11:36:36 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:36:36 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:36 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'wwp', 'keHuBianMa': 96013, 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '刘田秀华', 'zhuJiMa': '', 'yingYeZhiZhao': '', 'diZhi': '北京', 'zhuLianXiRen': '刘大豆', 'dianHua': '', 'shouJi': '13623679867'}
+2025-07-11 11:36:36 [INFO] 查询客户信息列表:
+2025-07-11 11:36:36 [INFO] 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:36:36 [INFO] 客户编码：96013
+2025-07-11 11:36:36 [INFO] 测试执行后
+2025-07-11 11:36:39 [INFO] 测试执行前
+2025-07-11 11:36:39 [INFO] 开始备份数据
+2025-07-11 11:36:39 [ERROR] 执行SQL失败: CREATE TABLE md_cus_back SELECT * FROM md_cus
+2025-07-11 11:36:39 [ERROR] (1050, "Table 'md_cus_back' already exists")
+2025-07-11 11:36:39 [ERROR] mysql执行失败
+2025-07-11 11:36:39 [ERROR] 执行SQL失败: CREATE TABLE wm_im_notice_h_back SELECT * FROM wm_im_notice_h
+2025-07-11 11:36:39 [ERROR] (1050, "Table 'wm_im_notice_h_back' already exists")
+2025-07-11 11:36:39 [ERROR] mysql执行失败
+2025-07-11 11:36:39 [INFO] 请求方式：post
+2025-07-11 11:36:39 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:36:39 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:39 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'wwp', 'keHuBianMa': 50689, 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '刘郭亮', 'zhuJiMa': '', 'yingYeZhiZhao': '', 'diZhi': '北京', 'zhuLianXiRen': '刘大豆', 'dianHua': '', 'shouJi': '13623679867'}
+2025-07-11 11:36:39 [INFO] 查询客户信息列表:
+2025-07-11 11:36:39 [INFO] 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:36:39 [INFO] 客户编码：50689
+2025-07-11 11:36:39 [INFO] 测试执行后

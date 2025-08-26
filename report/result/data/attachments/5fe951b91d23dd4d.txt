@@ -1,0 +1,21 @@
+2025-07-11 11:44:10 [INFO] 测试执行前
+2025-07-11 11:44:10 [INFO] 请求方式：post
+2025-07-11 11:44:10 [INFO] 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-11 11:44:10 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:10 [INFO] 请求体值：{'id': '', 'imNoticeItem': 'ff80808197d85d4c0197f43661ee0a31', 'binSta': 'N', 'imNoticeId': 'RK20250710-0018', 'goodsId': '4785203', 'qmOkQuaty': 100, 'qmOkQuat': 100, 'binId': '001', 'proData': '2025-07-10', 'goodsBatch': '2025-07-10', 'recDeg': 12, 'itemText': '良品', 'tinId': 'A', 'baseInGoodscount': '20kg'}
+2025-07-11 11:44:10 [INFO] 其他入库
+2025-07-11 11:44:10 [INFO] 测试执行后
+2025-07-11 11:44:11 [INFO] 测试执行前
+2025-07-11 11:44:11 [INFO] 请求方式：post
+2025-07-11 11:44:11 [INFO] 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-11 11:44:11 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:11 [INFO] 请求体值：{'id': '', 'imNoticeItem': 'ff80808197d85d4c0197f43661ee0a31', 'binSta': 'N', 'imNoticeId': 'RK20250710-0018', 'goodsId': '4785203', 'qmOkQuaty': 100, 'qmOkQuat': 100, 'binId': '001', 'proData': '2025-07-10', 'goodsBatch': '2025-07-10', 'recDeg': 12, 'itemText': '良品', 'tinId': 'A', 'baseInGoodscount': '20kg'}
+2025-07-11 11:44:11 [INFO] 其他入库
+2025-07-11 11:44:11 [INFO] 测试执行后
+2025-07-11 11:44:12 [INFO] 测试执行前
+2025-07-11 11:44:12 [INFO] 请求方式：post
+2025-07-11 11:44:12 [INFO] 接口地址：http://10.59.9.32/jeewms/wmInQmIController.do?doAdd
+2025-07-11 11:44:12 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:12 [INFO] 请求体值：{'id': '', 'imNoticeItem': 'ff80808197d85d4c0197f43661ee0a31', 'binSta': 'N', 'imNoticeId': 'RK20250710-0018', 'goodsId': '4785203', 'qmOkQuaty': 100, 'qmOkQuat': 100, 'binId': '001', 'proData': '2025-07-10', 'goodsBatch': '2025-07-10', 'recDeg': 12, 'itemText': '良品', 'tinId': 'A', 'baseInGoodscount': '20kg'}
+2025-07-11 11:44:12 [INFO] 其他入库
+2025-07-11 11:44:12 [INFO] 测试执行后

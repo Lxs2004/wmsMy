@@ -1,0 +1,7 @@
+2025-07-08 21:34:48 [[32mINFO[0m] 测试执行前
+2025-07-08 21:34:48 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:34:48 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/mdSupController.do?doAdd
+2025-07-08 21:34:48 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:34:48 [[32mINFO[0m] 请求体值：{'xingYeFenLei': None, 'gysBianMa': '2186', 'zhongWenQch': '小刀电动车', 'zhuLianXiRen': '小黑', 'shouJi': '15900858090'}
+2025-07-08 21:34:48 [[32mINFO[0m] 查询角色信息列表:
+2025-07-08 21:34:48 [[32mINFO[0m] 测试执行后

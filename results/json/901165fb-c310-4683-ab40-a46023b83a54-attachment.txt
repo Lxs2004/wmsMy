@@ -1,0 +1,84 @@
+2025-07-08 21:33:30 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:31 [[32mINFO[0m] 备份 cus 表数据到 md_cus_back
+2025-07-08 21:33:31 [[32mINFO[0m] 备份 sup 表数据到 md_sup_back
+2025-07-08 21:33:31 [[32mINFO[0m] 备份 goods 表数据到 md_goods_back
+2025-07-08 21:33:31 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:31 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/mdSupController.do
+2025-07-08 21:33:31 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:31 [[32mINFO[0m] 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 57996, 'zhongWenQch': None, 'diZhi': '海南省郑州县沙市韩路b座 475832', 'zhuLianXiRen': '颜兰英', 'dianHua': '', 'shouji': '18881579615', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 21:33:31 [[32mINFO[0m] 添加供应商:
+2025-07-08 21:33:31 [[32mINFO[0m] <!doctype html><html lang="en"><head><title>HTTP Status 404 – Not Found</title><style type="text/css">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 – Not Found</h1><hr class="line" /><p><b>Type</b> Status Report</p><p><b>Message</b> &#47;jeewms&#47;mdSupController.do</p><p><b>Description</b> The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.</p><hr class="line" /><h3>Apache Tomcat/8.5.38</h3></body></html>
+2025-07-08 21:33:31 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:31 [[32mINFO[0m] 清空表 md_cus 数据
+2025-07-08 21:33:31 [[32mINFO[0m] 清空表 md_sup 数据
+2025-07-08 21:33:31 [[32mINFO[0m] 清空表 md_goods 数据
+2025-07-08 21:33:31 [[32mINFO[0m] 从 md_cus_back 还原 cus 表原始数据
+2025-07-08 21:33:31 [[32mINFO[0m] 从 md_sup_back 还原 sup 表原始数据
+2025-07-08 21:33:31 [[32mINFO[0m] 从 md_goods_back 还原 goods 表原始数据
+2025-07-08 21:33:31 [[32mINFO[0m] 删除临时表 md_cus_back
+2025-07-08 21:33:31 [[32mINFO[0m] 删除临时表 md_sup_back
+2025-07-08 21:33:31 [[32mINFO[0m] 删除临时表 md_goods_back
+2025-07-08 21:33:31 [[32mINFO[0m] 数据库连接已关闭
+2025-07-08 21:33:32 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:32 [[32mINFO[0m] 备份 cus 表数据到 md_cus_back
+2025-07-08 21:33:32 [[32mINFO[0m] 备份 sup 表数据到 md_sup_back
+2025-07-08 21:33:32 [[32mINFO[0m] 备份 goods 表数据到 md_goods_back
+2025-07-08 21:33:32 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:32 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/mdSupController.do
+2025-07-08 21:33:32 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:32 [[32mINFO[0m] 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 67145, 'zhongWenQch': None, 'diZhi': '台湾省汕尾市梁平大冶路F座 973654', 'zhuLianXiRen': '钟鹏', 'dianHua': '', 'shouji': '18094102664', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 21:33:32 [[32mINFO[0m] 添加供应商:
+2025-07-08 21:33:32 [[32mINFO[0m] <!doctype html><html lang="en"><head><title>HTTP Status 404 – Not Found</title><style type="text/css">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 – Not Found</h1><hr class="line" /><p><b>Type</b> Status Report</p><p><b>Message</b> &#47;jeewms&#47;mdSupController.do</p><p><b>Description</b> The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.</p><hr class="line" /><h3>Apache Tomcat/8.5.38</h3></body></html>
+2025-07-08 21:33:32 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:32 [[32mINFO[0m] 清空表 md_cus 数据
+2025-07-08 21:33:32 [[32mINFO[0m] 清空表 md_sup 数据
+2025-07-08 21:33:32 [[32mINFO[0m] 清空表 md_goods 数据
+2025-07-08 21:33:32 [[32mINFO[0m] 从 md_cus_back 还原 cus 表原始数据
+2025-07-08 21:33:32 [[32mINFO[0m] 从 md_sup_back 还原 sup 表原始数据
+2025-07-08 21:33:32 [[32mINFO[0m] 从 md_goods_back 还原 goods 表原始数据
+2025-07-08 21:33:32 [[32mINFO[0m] 删除临时表 md_cus_back
+2025-07-08 21:33:32 [[32mINFO[0m] 删除临时表 md_sup_back
+2025-07-08 21:33:32 [[32mINFO[0m] 删除临时表 md_goods_back
+2025-07-08 21:33:32 [[32mINFO[0m] 数据库连接已关闭
+2025-07-08 21:33:33 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:33 [[32mINFO[0m] 备份 cus 表数据到 md_cus_back
+2025-07-08 21:33:33 [[32mINFO[0m] 备份 sup 表数据到 md_sup_back
+2025-07-08 21:33:33 [[32mINFO[0m] 备份 goods 表数据到 md_goods_back
+2025-07-08 21:33:33 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:33 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/mdSupController.do
+2025-07-08 21:33:33 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:33 [[32mINFO[0m] 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 29491, 'zhongWenQch': None, 'diZhi': '湖北省军县普陀合肥街u座 448633', 'zhuLianXiRen': '李倩', 'dianHua': '', 'shouji': '15360643355', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 21:33:33 [[32mINFO[0m] 添加供应商:
+2025-07-08 21:33:33 [[32mINFO[0m] <!doctype html><html lang="en"><head><title>HTTP Status 404 – Not Found</title><style type="text/css">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 – Not Found</h1><hr class="line" /><p><b>Type</b> Status Report</p><p><b>Message</b> &#47;jeewms&#47;mdSupController.do</p><p><b>Description</b> The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.</p><hr class="line" /><h3>Apache Tomcat/8.5.38</h3></body></html>
+2025-07-08 21:33:33 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:33 [[32mINFO[0m] 清空表 md_cus 数据
+2025-07-08 21:33:33 [[32mINFO[0m] 清空表 md_sup 数据
+2025-07-08 21:33:33 [[32mINFO[0m] 清空表 md_goods 数据
+2025-07-08 21:33:33 [[32mINFO[0m] 从 md_cus_back 还原 cus 表原始数据
+2025-07-08 21:33:33 [[32mINFO[0m] 从 md_sup_back 还原 sup 表原始数据
+2025-07-08 21:33:33 [[32mINFO[0m] 从 md_goods_back 还原 goods 表原始数据
+2025-07-08 21:33:33 [[32mINFO[0m] 删除临时表 md_cus_back
+2025-07-08 21:33:33 [[32mINFO[0m] 删除临时表 md_sup_back
+2025-07-08 21:33:33 [[32mINFO[0m] 删除临时表 md_goods_back
+2025-07-08 21:33:33 [[32mINFO[0m] 数据库连接已关闭
+2025-07-08 21:33:40 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:40 [[32mINFO[0m] 备份 cus 表数据到 md_cus_back
+2025-07-08 21:33:40 [[32mINFO[0m] 备份 sup 表数据到 md_sup_back
+2025-07-08 21:33:40 [[32mINFO[0m] 备份 goods 表数据到 md_goods_back
+2025-07-08 21:33:40 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:40 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/mdSupController.do
+2025-07-08 21:33:40 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:40 [[32mINFO[0m] 请求体值：{'doAdd': '', 'id': '', 'xingYeFenLei': 'QY_SX_001', 'gysBianMa': 44980, 'zhongWenQch': None, 'diZhi': '安徽省六盘水市清城赵路N座 302395', 'zhuLianXiRen': '彭林', 'dianHua': '', 'shouji': '14515668733', 'emaildiZhi': '', 'beiZhu': ''}
+2025-07-08 21:33:40 [[32mINFO[0m] 添加供应商:
+2025-07-08 21:33:40 [[32mINFO[0m] <!doctype html><html lang="en"><head><title>HTTP Status 404 – Not Found</title><style type="text/css">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 – Not Found</h1><hr class="line" /><p><b>Type</b> Status Report</p><p><b>Message</b> &#47;jeewms&#47;mdSupController.do</p><p><b>Description</b> The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.</p><hr class="line" /><h3>Apache Tomcat/8.5.38</h3></body></html>
+2025-07-08 21:33:40 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:40 [[32mINFO[0m] 清空表 md_cus 数据
+2025-07-08 21:33:40 [[32mINFO[0m] 清空表 md_sup 数据
+2025-07-08 21:33:40 [[32mINFO[0m] 清空表 md_goods 数据
+2025-07-08 21:33:40 [[32mINFO[0m] 从 md_cus_back 还原 cus 表原始数据
+2025-07-08 21:33:40 [[32mINFO[0m] 从 md_sup_back 还原 sup 表原始数据
+2025-07-08 21:33:40 [[32mINFO[0m] 从 md_goods_back 还原 goods 表原始数据
+2025-07-08 21:33:40 [[32mINFO[0m] 删除临时表 md_cus_back
+2025-07-08 21:33:40 [[32mINFO[0m] 删除临时表 md_sup_back
+2025-07-08 21:33:40 [[32mINFO[0m] 删除临时表 md_goods_back
+2025-07-08 21:33:40 [[32mINFO[0m] 数据库连接已关闭

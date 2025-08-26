@@ -1,0 +1,34 @@
+2025-07-11 11:43:21 [INFO] ===== 测试方法开始 =====
+2025-07-11 11:43:22 [INFO] 请求参数: {'doAdd': '', 'xingYeFenLei': 'wwp', 'keHuBianMa': 83282, 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '刘林建华', 'zhuJiMa': '', 'yingYeZhiZhao': '', 'diZhi': '北京', 'zhuLianXiRen': '刘大豆', 'dianHua': '', 'shouJi': '13623679867'}
+2025-07-11 11:43:22 [INFO] 请求方式：post
+2025-07-11 11:43:22 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:43:22 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:43:22 [INFO] 请求体值：{'doAdd': '', 'xingYeFenLei': 'wwp', 'keHuBianMa': 83282, 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '刘林建华', 'zhuJiMa': '', 'yingYeZhiZhao': '', 'diZhi': '北京', 'zhuLianXiRen': '刘大豆', 'dianHua': '', 'shouJi': '13623679867'}
+2025-07-11 11:43:22 [INFO] 响应结果: 
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<!-- Link JScript-->
+<script type="text/javascript" src="plug-in/jquery/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="plug-in/jquery/jquery.cookie.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery-jrumble.js"></script>
+<script type="text/javascript" src="plug-in/login/js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="plug-in/login/js/iphone.check.js"></script>
+<script type="text/javascript" src="plug-in/login/js/login.js"></script>
+<script type="text/javascript">
+	    //判断如果当前页面不为主框架，则将主框架进行跳转
+	  	var tagert_URL = "/jeewms/loginController.do?login";
+	    if(self==top){
+	    	window.location.href = tagert_URL;
+	    }else{
+	    	top.location.href = tagert_URL;
+	    }
+	  </script>
+</body>
+</html>
+2025-07-11 11:43:22 [INFO] ===== 测试方法结束 =====

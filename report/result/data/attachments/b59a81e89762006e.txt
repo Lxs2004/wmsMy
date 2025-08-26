@@ -1,0 +1,28 @@
+2025-07-11 11:36:41 [INFO] 测试执行前
+2025-07-11 11:36:41 [INFO] 请求方式：post
+2025-07-11 11:36:41 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:36:41 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:41 [INFO] 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-11 11:36:41 [INFO] 查询客户进货信息列表:
+2025-07-11 11:36:41 [INFO] 测试执行后
+2025-07-11 11:36:46 [INFO] 测试执行前
+2025-07-11 11:36:46 [INFO] 请求方式：post
+2025-07-11 11:36:46 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:36:46 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:46 [INFO] 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-11 11:36:46 [INFO] 查询客户进货信息列表:
+2025-07-11 11:36:46 [INFO] 测试执行后
+2025-07-11 11:36:57 [INFO] 测试执行前
+2025-07-11 11:36:57 [INFO] 请求方式：post
+2025-07-11 11:36:57 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:36:57 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:36:57 [INFO] 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-11 11:36:57 [INFO] 查询客户进货信息列表:
+2025-07-11 11:36:57 [INFO] 测试执行后
+2025-07-11 11:37:01 [INFO] 测试执行前
+2025-07-11 11:37:01 [INFO] 请求方式：post
+2025-07-11 11:37:01 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:37:01 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:37:01 [INFO] 请求体值：{'cusCode': '23465467654121', 'imData': '2025-07-03 18:58:11', 'imCusCode': '666388821121', 'imCarNo': 23786764312121, 'imCarDri': '京东集团有限公司', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '02', 'imBeizhu': 123456, 'wmImNoticeIList[0].goodsCode': '689-煎饼果子-个', 'wmImNoticeIList[0].goodsCount': 1, 'wmImNoticeIList[0].binPre': 'I'}
+2025-07-11 11:37:01 [INFO] 查询客户进货信息列表:
+2025-07-11 11:37:02 [INFO] 测试执行后

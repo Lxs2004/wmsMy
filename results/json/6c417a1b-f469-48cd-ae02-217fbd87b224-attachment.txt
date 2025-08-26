@@ -1,0 +1,28 @@
+2025-07-08 21:35:08 [[32mINFO[0m] 测试执行前
+2025-07-08 21:35:08 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:35:08 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/wmImNoticeHController.do?doAdd
+2025-07-08 21:35:08 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:35:08 [[32mINFO[0m] 请求体值：{'cusCode': None, 'imData': '2025-07-17 19:47:46', 'imCusCode': '2186', 'imCarNo': '2187', 'imCarDri': '2188', 'supName': None, 'areaCode': 'A库区', 'storeCode': None, 'orderTypeCode': '04', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:35:08 [[32mINFO[0m] 录入越库订单列表:
+2025-07-08 21:35:08 [[32mINFO[0m] 测试执行后
+2025-07-08 21:35:09 [[32mINFO[0m] 测试执行前
+2025-07-08 21:35:09 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:35:09 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/wmImNoticeHController.do?doAdd
+2025-07-08 21:35:09 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:35:09 [[32mINFO[0m] 请求体值：{'cusCode': None, 'imData': '2025-07-17 19:47:46', 'imCusCode': '2186', 'imCarNo': '2187', 'imCarDri': '2188', 'supName': None, 'areaCode': 'A库区', 'storeCode': None, 'orderTypeCode': '04', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:35:09 [[32mINFO[0m] 录入越库订单列表:
+2025-07-08 21:35:09 [[32mINFO[0m] 测试执行后
+2025-07-08 21:35:10 [[32mINFO[0m] 测试执行前
+2025-07-08 21:35:10 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:35:10 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/wmImNoticeHController.do?doAdd
+2025-07-08 21:35:10 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:35:10 [[32mINFO[0m] 请求体值：{'cusCode': None, 'imData': '2025-07-17 19:47:46', 'imCusCode': '2186', 'imCarNo': '2187', 'imCarDri': '2188', 'supName': None, 'areaCode': 'A库区', 'storeCode': None, 'orderTypeCode': '04', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:35:10 [[32mINFO[0m] 录入越库订单列表:
+2025-07-08 21:35:10 [[32mINFO[0m] 测试执行后
+2025-07-08 21:35:11 [[32mINFO[0m] 测试执行前
+2025-07-08 21:35:11 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:35:11 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/wmImNoticeHController.do?doAdd
+2025-07-08 21:35:11 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:35:11 [[32mINFO[0m] 请求体值：{'cusCode': None, 'imData': '2025-07-17 19:47:46', 'imCusCode': '2186', 'imCarNo': '2187', 'imCarDri': '2188', 'supName': None, 'areaCode': 'A库区', 'storeCode': None, 'orderTypeCode': '04', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-08 21:35:11 [[32mINFO[0m] 录入越库订单列表:
+2025-07-08 21:35:11 [[32mINFO[0m] 测试执行后

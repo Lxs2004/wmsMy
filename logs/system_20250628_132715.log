@@ -1,0 +1,1105 @@
+2025-06-28 13:27:15,770 -> faker.factory -> DEBUG ->factory.py--factory:20 -> Not in REPL -> leaving logger event level as is.
+2025-06-28 13:27:16,439 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.address`.
+2025-06-28 13:27:16,454 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.address` has been localized to `en_US`.
+2025-06-28 13:27:16,454 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.automotive`.
+2025-06-28 13:27:16,468 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.automotive` has been localized to `en_US`.
+2025-06-28 13:27:16,468 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.bank`.
+2025-06-28 13:27:16,468 -> faker.factory -> DEBUG ->factory.py--factory:88 -> Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2025-06-28 13:27:16,468 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.barcode`.
+2025-06-28 13:27:16,468 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.barcode` has been localized to `en_US`.
+2025-06-28 13:27:16,484 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.color`.
+2025-06-28 13:27:16,484 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.color` has been localized to `en_US`.
+2025-06-28 13:27:16,489 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.company`.
+2025-06-28 13:27:16,489 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.company` has been localized to `en_US`.
+2025-06-28 13:27:16,489 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2025-06-28 13:27:16,499 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.credit_card` has been localized to `en_US`.
+2025-06-28 13:27:16,499 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.currency`.
+2025-06-28 13:27:16,499 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.currency` has been localized to `en_US`.
+2025-06-28 13:27:16,499 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.date_time`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.date_time` has been localized to `en_US`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.geo`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.geo` has been localized to `en_US`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.internet`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.internet` has been localized to `en_US`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.isbn`.
+2025-06-28 13:27:16,515 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.isbn` has been localized to `en_US`.
+2025-06-28 13:27:16,531 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.job`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.job` has been localized to `en_US`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.lorem`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.lorem` has been localized to `en_US`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.misc`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.misc` has been localized to `en_US`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.passport`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.passport` has been localized to `en_US`.
+2025-06-28 13:27:16,535 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.person`.
+2025-06-28 13:27:16,551 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.person` has been localized to `en_US`.
+2025-06-28 13:27:16,553 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.phone_number` has been localized to `en_US`.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:78 -> Looking for locale `en_US` in provider `faker.providers.ssn`.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:97 -> Provider `faker.providers.ssn` has been localized to `en_US`.
+2025-06-28 13:27:16,563 -> faker.factory -> DEBUG ->factory.py--factory:108 -> Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not utilized for this provider.
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:25 -> 
+========== 正在加载环境: dev ==========
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:26 -> 命令行参数获取到的环境名: dev
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:27 -> 尝试加载文件: .env.dev
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:32 -> 加载后的配置:
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:33 -> API_BASE_URL: http://10.59.9.8:7007
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:34 -> AUTH_TOKEN: test_token_test
+2025-06-28 13:27:16,563 -> root -> INFO ->conftest.py--conftest:35 -> COOKIE: JSESSIONID=5D35E8B09F8573C38DA6684680F4704C
+2025-06-28 13:27:16,563 -> root -> INFO ->test_role_search.py--test_role_search:25 -> 测试执行前
+2025-06-28 13:27:16,579 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-06-28 13:27:16,579 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.8:7007/boss/pms/role/list/
+2025-06-28 13:27:16,579 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-06-28 13:27:16,579 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'roleName': '刘玉梅1', 'pageNum': 1, 'numPerPage': 30}
+2025-06-28 13:27:16,595 -> root -> INFO ->test_role_search.py--test_role_search:51 -> 查询角色信息列表:
+2025-06-28 13:27:16,595 -> root -> INFO ->test_role_search.py--test_role_search:54 -> 
+
+
+
+
+
+
+
+<form id="pagerForm" method="post" action="/boss/pms/role/list">
+  
+<input type="hidden" name="pageNum" value="1" />
+<input type="hidden" name="numPerPage" value="30" />
+</form>
+<div class="pageHeader">
+	<form id="pagerForm" onsubmit="return navTabSearch(this);" action="/boss/pms/role/list" method="post">
+		<div class="searchBar">
+			<table class="searchContent">
+				<tr>
+					<td>
+						角色名称：
+						<input type="text" name="roleName" value="刘玉梅1" size="30" alt="模糊查询" />
+					</td>
+					<td>
+						<div class="subBar">
+							<ul>
+								<li>
+									<div class="buttonActive">
+										<div class="buttonContent">
+											<button type="submit">查询</button>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</form>
+</div>
+<div class="pageContent">
+
+	<div class="panelBar">
+		<ul class="toolBar">
+			<li>
+				<a class="add" href="/boss/pms/role/addUI" target="dialog" width="550" height="300" rel="input" title="添加角色">
+					<span>添加角色</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+
+	<table class="table" targetType="navTab" asc="asc" desc="desc" width="100%" layoutH="111">
+		<thead>
+			<tr>
+				<th>序号</th>
+				<th>角色名称</th>
+				<th>角色编码</th>
+				<th>描述</th>
+				<th>创建时间</th>
+				<th>操作</th>
+				<!-- 图标列不能居中 -->
+			</tr>
+		</thead>
+		<tbody>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>1</td>
+					<td>刘玉梅1</td>
+					<td>zsf1</td>
+					<td>asd1</td>
+					<td>
+						2025-06-26 14:48:02
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=23" title="为角色【刘玉梅1】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=23" title="为角色【刘玉梅1】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=23" title="修改角色【刘玉梅1】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=23" title="删除角色【刘玉梅1】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+		</tbody>
+	</table>
+	<!-- 分页条 -->
+	
+<div class="panelBar">
+	<div class="pages">
+		<span>显示</span>
+		<select theme="simple" cssClass="combox" name="numPerPage"
+			value="30" onchange="navTabPageBreak({numPerPage:this.value})">
+			
+				<option value="15" >15</option>
+			
+				<option value="30" selected="selected">30</option>
+			
+				<option value="45" >45</option>
+			
+				<option value="60" >60</option>
+			
+				<option value="75" >75</option>
+			
+				<option value="90" >90</option>
+			
+		</select>
+		<span> 条,共<a style="color: red">1</a>条, 共1页, 当前第1页 </span>
+	</div>
+	<div class="pagination" targetType="navTab"
+		totalCount="1" numPerPage="30"
+		pageNumShown="10"
+		currentPage="1"></div>
+</div>
+</div>
+
+2025-06-28 13:27:16,615 -> root -> INFO ->test_role_search.py--test_role_search:74 -> 总记录数: 1, 总页数: 1, 当前页: 1
+2025-06-28 13:27:16,832 -> root -> INFO ->test_role_search.py--test_role_search:99 -> 所有断言执行完毕，汇总结果
+2025-06-28 13:27:16,832 -> root -> INFO ->test_role_search.py--test_role_search:29 -> 测试执行后
+2025-06-28 13:27:16,853 -> root -> INFO ->test_role_search.py--test_role_search:25 -> 测试执行前
+2025-06-28 13:27:16,864 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-06-28 13:27:16,864 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.8:7007/boss/pms/role/list/
+2025-06-28 13:27:16,864 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-06-28 13:27:16,864 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'roleName': '李', 'pageNum': 1, 'numPerPage': 30}
+2025-06-28 13:27:16,880 -> root -> INFO ->test_role_search.py--test_role_search:51 -> 查询角色信息列表:
+2025-06-28 13:27:16,880 -> root -> INFO ->test_role_search.py--test_role_search:54 -> 
+
+
+
+
+
+
+
+<form id="pagerForm" method="post" action="/boss/pms/role/list">
+  
+<input type="hidden" name="pageNum" value="1" />
+<input type="hidden" name="numPerPage" value="30" />
+</form>
+<div class="pageHeader">
+	<form id="pagerForm" onsubmit="return navTabSearch(this);" action="/boss/pms/role/list" method="post">
+		<div class="searchBar">
+			<table class="searchContent">
+				<tr>
+					<td>
+						角色名称：
+						<input type="text" name="roleName" value="李" size="30" alt="模糊查询" />
+					</td>
+					<td>
+						<div class="subBar">
+							<ul>
+								<li>
+									<div class="buttonActive">
+										<div class="buttonContent">
+											<button type="submit">查询</button>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</form>
+</div>
+<div class="pageContent">
+
+	<div class="panelBar">
+		<ul class="toolBar">
+			<li>
+				<a class="add" href="/boss/pms/role/addUI" target="dialog" width="550" height="300" rel="input" title="添加角色">
+					<span>添加角色</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+
+	<table class="table" targetType="navTab" asc="asc" desc="desc" width="100%" layoutH="111">
+		<thead>
+			<tr>
+				<th>序号</th>
+				<th>角色名称</th>
+				<th>角色编码</th>
+				<th>描述</th>
+				<th>创建时间</th>
+				<th>操作</th>
+				<!-- 图标列不能居中 -->
+			</tr>
+		</thead>
+		<tbody>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>1</td>
+					<td>李甜甜</td>
+					<td>asd</td>
+					<td>游客身份</td>
+					<td>
+						2025-06-26 09:05:10
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=13" title="为角色【李甜甜】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=13" title="为角色【李甜甜】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=13" title="修改角色【李甜甜】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=13" title="删除角色【李甜甜】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>2</td>
+					<td>李天天</td>
+					<td>zbn</td>
+					<td>游客身份</td>
+					<td>
+						2025-06-26 08:10:27
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=12" title="为角色【李天天】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=12" title="为角色【李天天】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=12" title="修改角色【李天天】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=12" title="删除角色【李天天】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+		</tbody>
+	</table>
+	<!-- 分页条 -->
+	
+<div class="panelBar">
+	<div class="pages">
+		<span>显示</span>
+		<select theme="simple" cssClass="combox" name="numPerPage"
+			value="30" onchange="navTabPageBreak({numPerPage:this.value})">
+			
+				<option value="15" >15</option>
+			
+				<option value="30" selected="selected">30</option>
+			
+				<option value="45" >45</option>
+			
+				<option value="60" >60</option>
+			
+				<option value="75" >75</option>
+			
+				<option value="90" >90</option>
+			
+		</select>
+		<span> 条,共<a style="color: red">2</a>条, 共1页, 当前第1页 </span>
+	</div>
+	<div class="pagination" targetType="navTab"
+		totalCount="2" numPerPage="30"
+		pageNumShown="10"
+		currentPage="1"></div>
+</div>
+</div>
+
+2025-06-28 13:27:16,884 -> root -> INFO ->test_role_search.py--test_role_search:74 -> 总记录数: 2, 总页数: 1, 当前页: 1
+2025-06-28 13:27:16,906 -> root -> INFO ->test_role_search.py--test_role_search:99 -> 所有断言执行完毕，汇总结果
+2025-06-28 13:27:16,906 -> root -> INFO ->test_role_search.py--test_role_search:29 -> 测试执行后
+2025-06-28 13:27:16,920 -> root -> INFO ->test_role_search.py--test_role_search:25 -> 测试执行前
+2025-06-28 13:27:16,922 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-06-28 13:27:16,922 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.8:7007/boss/pms/role/list/
+2025-06-28 13:27:16,922 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-06-28 13:27:16,922 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'roleName': '张三李四打架', 'pageNum': 1, 'numPerPage': 30}
+2025-06-28 13:27:16,932 -> root -> INFO ->test_role_search.py--test_role_search:51 -> 查询角色信息列表:
+2025-06-28 13:27:16,932 -> root -> INFO ->test_role_search.py--test_role_search:54 -> 
+
+
+
+
+
+
+
+<form id="pagerForm" method="post" action="/boss/pms/role/list">
+  
+<input type="hidden" name="pageNum" value="1" />
+<input type="hidden" name="numPerPage" value="30" />
+</form>
+<div class="pageHeader">
+	<form id="pagerForm" onsubmit="return navTabSearch(this);" action="/boss/pms/role/list" method="post">
+		<div class="searchBar">
+			<table class="searchContent">
+				<tr>
+					<td>
+						角色名称：
+						<input type="text" name="roleName" value="张三李四打架" size="30" alt="模糊查询" />
+					</td>
+					<td>
+						<div class="subBar">
+							<ul>
+								<li>
+									<div class="buttonActive">
+										<div class="buttonContent">
+											<button type="submit">查询</button>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</form>
+</div>
+<div class="pageContent">
+
+	<div class="panelBar">
+		<ul class="toolBar">
+			<li>
+				<a class="add" href="/boss/pms/role/addUI" target="dialog" width="550" height="300" rel="input" title="添加角色">
+					<span>添加角色</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+
+	<table class="table" targetType="navTab" asc="asc" desc="desc" width="100%" layoutH="111">
+		<thead>
+			<tr>
+				<th>序号</th>
+				<th>角色名称</th>
+				<th>角色编码</th>
+				<th>描述</th>
+				<th>创建时间</th>
+				<th>操作</th>
+				<!-- 图标列不能居中 -->
+			</tr>
+		</thead>
+		<tbody>
+			
+		</tbody>
+	</table>
+	<!-- 分页条 -->
+	
+<div class="panelBar">
+	<div class="pages">
+		<span>显示</span>
+		<select theme="simple" cssClass="combox" name="numPerPage"
+			value="30" onchange="navTabPageBreak({numPerPage:this.value})">
+			
+				<option value="15" >15</option>
+			
+				<option value="30" selected="selected">30</option>
+			
+				<option value="45" >45</option>
+			
+				<option value="60" >60</option>
+			
+				<option value="75" >75</option>
+			
+				<option value="90" >90</option>
+			
+		</select>
+		<span> 条,共<a style="color: red">0</a>条, 共0页, 当前第1页 </span>
+	</div>
+	<div class="pagination" targetType="navTab"
+		totalCount="0" numPerPage="30"
+		pageNumShown="10"
+		currentPage="1"></div>
+</div>
+</div>
+
+2025-06-28 13:27:16,932 -> root -> INFO ->test_role_search.py--test_role_search:74 -> 总记录数: 0, 总页数: 0, 当前页: 1
+2025-06-28 13:27:16,964 -> root -> INFO ->test_role_search.py--test_role_search:99 -> 所有断言执行完毕，汇总结果
+2025-06-28 13:27:16,964 -> root -> INFO ->test_role_search.py--test_role_search:29 -> 测试执行后
+2025-06-28 13:27:16,964 -> root -> INFO ->test_role_search.py--test_role_search:25 -> 测试执行前
+2025-06-28 13:27:16,980 -> root -> INFO ->apikey.py--apikey:25 -> 请求方式：post
+2025-06-28 13:27:16,980 -> root -> INFO ->apikey.py--apikey:26 -> 接口地址：http://10.59.9.8:7007/boss/pms/role/list/
+2025-06-28 13:27:16,980 -> root -> INFO ->apikey.py--apikey:27 -> 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-06-28 13:27:16,980 -> root -> INFO ->apikey.py--apikey:32 -> 请求体值：{'roleName': None, 'pageNum': None, 'numPerPage': None}
+2025-06-28 13:27:16,996 -> root -> INFO ->test_role_search.py--test_role_search:51 -> 查询角色信息列表:
+2025-06-28 13:27:16,996 -> root -> INFO ->test_role_search.py--test_role_search:54 -> 
+
+
+
+
+
+
+
+<form id="pagerForm" method="post" action="/boss/pms/role/list">
+  
+<input type="hidden" name="pageNum" value="1" />
+<input type="hidden" name="numPerPage" value="15" />
+</form>
+<div class="pageHeader">
+	<form id="pagerForm" onsubmit="return navTabSearch(this);" action="/boss/pms/role/list" method="post">
+		<div class="searchBar">
+			<table class="searchContent">
+				<tr>
+					<td>
+						角色名称：
+						<input type="text" name="roleName" value="" size="30" alt="模糊查询" />
+					</td>
+					<td>
+						<div class="subBar">
+							<ul>
+								<li>
+									<div class="buttonActive">
+										<div class="buttonContent">
+											<button type="submit">查询</button>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</form>
+</div>
+<div class="pageContent">
+
+	<div class="panelBar">
+		<ul class="toolBar">
+			<li>
+				<a class="add" href="/boss/pms/role/addUI" target="dialog" width="550" height="300" rel="input" title="添加角色">
+					<span>添加角色</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+
+	<table class="table" targetType="navTab" asc="asc" desc="desc" width="100%" layoutH="111">
+		<thead>
+			<tr>
+				<th>序号</th>
+				<th>角色名称</th>
+				<th>角色编码</th>
+				<th>描述</th>
+				<th>创建时间</th>
+				<th>操作</th>
+				<!-- 图标列不能居中 -->
+			</tr>
+		</thead>
+		<tbody>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>1</td>
+					<td>jkljkl</td>
+					<td>jkljkl</td>
+					<td>jkljkl</td>
+					<td>
+						2025-06-27 19:43:55
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=42" title="为角色【jkljkl】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=42" title="为角色【jkljkl】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=42" title="修改角色【jkljkl】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=42" title="删除角色【jkljkl】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>2</td>
+					<td>jkl</td>
+					<td>jkl</td>
+					<td>jkl</td>
+					<td>
+						2025-06-27 19:38:04
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=41" title="为角色【jkl】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=41" title="为角色【jkl】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=41" title="修改角色【jkl】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=41" title="删除角色【jkl】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>3</td>
+					<td>662719</td>
+					<td>662719</td>
+					<td>662719</td>
+					<td>
+						2025-06-27 19:34:12
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=40" title="为角色【662719】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=40" title="为角色【662719】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=40" title="修改角色【662719】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=40" title="删除角色【662719】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>4</td>
+					<td>kai</td>
+					<td>119</td>
+					<td>测试主管</td>
+					<td>
+						2025-06-27 19:06:17
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=37" title="为角色【kai】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=37" title="为角色【kai】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=37" title="修改角色【kai】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=37" title="删除角色【kai】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>5</td>
+					<td>孟勤凯</td>
+					<td>110</td>
+					<td>测试主管</td>
+					<td>
+						2025-06-27 19:05:22
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=36" title="为角色【孟勤凯】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=36" title="为角色【孟勤凯】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=36" title="修改角色【孟勤凯】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=36" title="删除角色【孟勤凯】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>6</td>
+					<td>6789</td>
+					<td>6789</td>
+					<td>6789</td>
+					<td>
+						2025-06-27 13:37:06
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=31" title="为角色【6789】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=31" title="为角色【6789】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=31" title="修改角色【6789】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=31" title="删除角色【6789】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>7</td>
+					<td>adsjflkasdjk</td>
+					<td>sdjfksjfls</td>
+					<td>sldjflk</td>
+					<td>
+						2025-06-27 11:25:14
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=29" title="为角色【adsjflkasdjk】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=29" title="为角色【adsjflkasdjk】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=29" title="修改角色【adsjflkasdjk】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=29" title="删除角色【adsjflkasdjk】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>8</td>
+					<td>66277</td>
+					<td>66277</td>
+					<td>66277</td>
+					<td>
+						2025-06-27 10:53:52
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=28" title="为角色【66277】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=28" title="为角色【66277】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=28" title="修改角色【66277】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=28" title="删除角色【66277】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>9</td>
+					<td>whhhh</td>
+					<td>123</td>
+					<td>bgfgf</td>
+					<td>
+						2025-06-26 21:08:51
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=24" title="为角色【whhhh】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=24" title="为角色【whhhh】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=24" title="修改角色【whhhh】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=24" title="删除角色【whhhh】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>10</td>
+					<td>刘玉梅1</td>
+					<td>zsf1</td>
+					<td>asd1</td>
+					<td>
+						2025-06-26 14:48:02
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=23" title="为角色【刘玉梅1】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=23" title="为角色【刘玉梅1】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=23" title="修改角色【刘玉梅1】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=23" title="删除角色【刘玉梅1】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>11</td>
+					<td>whh</td>
+					<td>13141</td>
+					<td>别笑小丑</td>
+					<td>
+						2025-06-26 11:56:33
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=18" title="为角色【whh】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=18" title="为角色【whh】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=18" title="修改角色【whh】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=18" title="删除角色【whh】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>12</td>
+					<td>刘玉梅</td>
+					<td>zsf</td>
+					<td>asd</td>
+					<td>
+						2025-06-26 11:29:01
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=16" title="为角色【刘玉梅】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=16" title="为角色【刘玉梅】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=16" title="修改角色【刘玉梅】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=16" title="删除角色【刘玉梅】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>13</td>
+					<td>七里香</td>
+					<td>5348038474161305</td>
+					<td>收改治声色。</td>
+					<td>
+						2025-06-26 11:10:36
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=15" title="为角色【七里香】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=15" title="为角色【七里香】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=15" title="修改角色【七里香】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=15" title="删除角色【七里香】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>14</td>
+					<td>红尘客栈</td>
+					<td>577221630972093</td>
+					<td>水级风身计导却大。</td>
+					<td>
+						2025-06-26 11:10:01
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=14" title="为角色【红尘客栈】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=14" title="为角色【红尘客栈】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=14" title="修改角色【红尘客栈】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=14" title="删除角色【红尘客栈】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>15</td>
+					<td>李甜甜</td>
+					<td>asd</td>
+					<td>游客身份</td>
+					<td>
+						2025-06-26 09:05:10
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=13" title="为角色【李甜甜】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=13" title="为角色【李甜甜】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=13" title="修改角色【李甜甜】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=13" title="删除角色【李甜甜】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>16</td>
+					<td>李天天</td>
+					<td>zbn</td>
+					<td>游客身份</td>
+					<td>
+						2025-06-26 08:10:27
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=12" title="为角色【李天天】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=12" title="为角色【李天天】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=12" title="修改角色【李天天】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=12" title="删除角色【李天天】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>17</td>
+					<td>166</td>
+					<td>166</td>
+					<td>166</td>
+					<td>
+						2025-06-25 23:16:34
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=11" title="为角色【166】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=11" title="为角色【166】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=11" title="修改角色【166】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=11" title="删除角色【166】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>18</td>
+					<td>165</td>
+					<td>165</td>
+					<td>165</td>
+					<td>
+						2025-06-25 23:14:02
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=10" title="为角色【165】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=10" title="为角色【165】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=10" title="修改角色【165】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=10" title="删除角色【165】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>19</td>
+					<td>66625</td>
+					<td>66625</td>
+					<td>66625</td>
+					<td>
+						2025-06-25 23:02:59
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=9" title="为角色【66625】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=9" title="为角色【66625】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=9" title="修改角色【66625】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=9" title="删除角色【66625】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>20</td>
+					<td>111111</td>
+					<td>111111</td>
+					<td>111111</td>
+					<td>
+						2025-06-25 23:00:51
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=8" title="为角色【111111】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=8" title="为角色【111111】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=8" title="修改角色【111111】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=8" title="删除角色【111111】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>21</td>
+					<td>用户3</td>
+					<td>Guest22</td>
+					<td>游客身份2</td>
+					<td>
+						2025-06-25 18:57:15
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=5" title="为角色【用户3】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=5" title="为角色【用户3】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=5" title="修改角色【用户3】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=5" title="删除角色【用户3】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>22</td>
+					<td>用户2</td>
+					<td>Guest2</td>
+					<td>游客身份2</td>
+					<td>
+						2025-06-25 18:56:47
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=4" title="为角色【用户2】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=4" title="为角色【用户2】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=4" title="修改角色【用户2】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=4" title="删除角色【用户2】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>23</td>
+					<td>aaaaa</td>
+					<td>idempotency_lock</td>
+					<td>游客身份</td>
+					<td>
+						2016-06-03 11:07:43
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=2" title="为角色【aaaaa】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=2" title="为角色【aaaaa】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=2" title="修改角色【aaaaa】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=2" title="删除角色【aaaaa】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+				
+				<tr target="sid_user" rel="">
+					<td>24</td>
+					<td>超级管理员角色</td>
+					<td>admin</td>
+					<td>超级管理员角色</td>
+					<td>
+						2016-06-03 11:07:43
+					</td>
+					<td>
+						[
+						<a href="/boss/pms/role/assignMenuUI?roleId=1" title="为角色【超级管理员角色】分配菜单" target="dialog" width="950" style="color: blue">分配菜单</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/assignPermissionUI?roleId=1" title="为角色【超级管理员角色】分配权限" target="dialog" width="950" style="color: blue">分配权限</a>
+						] &nbsp;[
+						<a href="/boss/pms/role/editUI?roleId=1" title="修改角色【超级管理员角色】" target="dialog" width="550" height="300" rel="input" style="color: blue">修改</a>
+						]
+						
+							&nbsp;[<a href="/boss/pms/role/delete?roleId=1" title="删除角色【超级管理员角色】" target="ajaxTodo" style="color: blue">删除</a>]
+							
+					</td>
+				</tr>
+			
+		</tbody>
+	</table>
+	<!-- 分页条 -->
+	
+<div class="panelBar">
+	<div class="pages">
+		<span>显示</span>
+		<select theme="simple" cssClass="combox" name="numPerPage"
+			value="15" onchange="navTabPageBreak({numPerPage:this.value})">
+			
+				<option value="15" selected="selected">15</option>
+			
+				<option value="30" >30</option>
+			
+				<option value="45" >45</option>
+			
+				<option value="60" >60</option>
+			
+				<option value="75" >75</option>
+			
+				<option value="90" >90</option>
+			
+		</select>
+		<span> 条,共<a style="color: red">24</a>条, 共2页, 当前第1页 </span>
+	</div>
+	<div class="pagination" targetType="navTab"
+		totalCount="24" numPerPage="15"
+		pageNumShown="10"
+		currentPage="1"></div>
+</div>
+</div>
+
+2025-06-28 13:27:17,031 -> root -> INFO ->test_role_search.py--test_role_search:74 -> 总记录数: 24, 总页数: 2, 当前页: 1
+2025-06-28 13:27:17,067 -> root -> INFO ->test_role_search.py--test_role_search:99 -> 所有断言执行完毕，汇总结果
+2025-06-28 13:27:17,083 -> root -> INFO ->test_role_search.py--test_role_search:29 -> 测试执行后
+2025-06-28 13:27:17,095 -> root -> INFO ->conftest.py--conftest:41 -> 
+测试完成，使用的环境: dev

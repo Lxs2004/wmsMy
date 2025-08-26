@@ -1,0 +1,24 @@
+2025-07-11 11:33:06 [INFO] 
+========== 正在加载环境: dev ==========
+2025-07-11 11:33:06 [INFO] 命令行参数获取到的环境名: dev
+2025-07-11 11:33:06 [INFO] 尝试加载文件: .env.dev
+2025-07-11 11:33:06 [INFO] 加载后的配置:
+2025-07-11 11:33:06 [INFO] API_BASE_URL: http://10.59.9.32
+2025-07-11 11:33:06 [INFO] AUTH_TOKEN: test_token_dev
+2025-07-11 11:33:06 [INFO] COOKIE: JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;
+2025-07-11 11:33:06 [INFO] ===== 测试开始 =====
+2025-07-11 11:33:06 [INFO] 请求参数: {'saveOrUpdate': '', 'wendu_dd': '申桂珍', 'wendu_cjsj': '2025-07-11 11:33:06', 'wendu_zhi': '7℃', 'tableName': 'wm_wendu'}
+2025-07-11 11:33:06 [INFO] 请求方式：post
+2025-07-11 11:33:06 [INFO] 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do
+2025-07-11 11:33:06 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:33:06 [INFO] 请求体值：{'saveOrUpdate': '', 'wendu_dd': '申桂珍', 'wendu_cjsj': '2025-07-11 11:33:06', 'wendu_zhi': '7℃', 'tableName': 'wm_wendu'}
+2025-07-11 11:33:06 [ERROR] 测试失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:33:07 [INFO] ===== 测试结束 =====
+2025-07-11 11:33:20 [INFO] ===== 测试开始 =====
+2025-07-11 11:33:20 [INFO] 请求参数: {'saveOrUpdate': '', 'wendu_dd': '窦瑞', 'wendu_cjsj': '2025-07-11 11:33:20', 'wendu_zhi': '3℃', 'tableName': 'wm_wendu'}
+2025-07-11 11:33:20 [INFO] 请求方式：post
+2025-07-11 11:33:20 [INFO] 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do
+2025-07-11 11:33:20 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:33:20 [INFO] 请求体值：{'saveOrUpdate': '', 'wendu_dd': '窦瑞', 'wendu_cjsj': '2025-07-11 11:33:20', 'wendu_zhi': '3℃', 'tableName': 'wm_wendu'}
+2025-07-11 11:33:20 [ERROR] 测试失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:33:20 [INFO] ===== 测试结束 =====

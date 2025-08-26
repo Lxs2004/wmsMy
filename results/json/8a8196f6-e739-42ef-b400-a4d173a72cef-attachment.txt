@@ -1,0 +1,14 @@
+2025-07-08 21:36:45 [[32mINFO[0m] 测试执行前
+2025-07-08 21:36:45 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:36:45 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/mdGoodsController.do?doAdd
+2025-07-08 21:36:45 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:36:45 [[32mINFO[0m] 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 21:36:45 [[32mINFO[0m] 添加商品
+2025-07-08 21:36:45 [[32mINFO[0m] 测试执行后
+2025-07-08 21:36:46 [[32mINFO[0m] 测试执行前
+2025-07-08 21:36:46 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:36:46 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/mdGoodsController.do?doAdd
+2025-07-08 21:36:46 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:36:46 [[32mINFO[0m] 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-08 21:36:46 [[32mINFO[0m] 添加商品
+2025-07-08 21:36:46 [[32mINFO[0m] 测试执行后

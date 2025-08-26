@@ -1,0 +1,44 @@
+2025-07-11 11:40:31 [INFO] 测试执行前
+2025-07-11 11:40:31 [INFO] 开始测试添加企业属性
+2025-07-11 11:40:31 [INFO] 成功备份表 ba_com_type 到 ba_com_type_backup
+2025-07-11 11:40:31 [INFO] 请求方式：post
+2025-07-11 11:40:31 [INFO] 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do?saveOrUpdate
+2025-07-11 11:40:31 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:40:31 [INFO] 请求体值：{'saveOrUpdate': '', 'tableName': 'ba_com_type', 'com_type_code': '456', 'com_type_name': '456'}
+2025-07-11 11:40:31 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:40:31 [INFO] 成功从 ba_com_type_backup 恢复表 ba_com_type
+2025-07-11 11:40:31 [INFO] 成功删除备份表 ba_com_type_backup
+2025-07-11 11:40:31 [INFO] 测试执行后
+2025-07-11 11:40:33 [INFO] 测试执行前
+2025-07-11 11:40:33 [INFO] 开始测试添加企业属性
+2025-07-11 11:40:33 [INFO] 成功备份表 ba_com_type 到 ba_com_type_backup
+2025-07-11 11:40:33 [INFO] 请求方式：post
+2025-07-11 11:40:33 [INFO] 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do?saveOrUpdate
+2025-07-11 11:40:33 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:40:33 [INFO] 请求体值：{'saveOrUpdate': '', 'tableName': 'ba_com_type', 'com_type_code': '456', 'com_type_name': '456'}
+2025-07-11 11:40:33 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:40:33 [INFO] 成功从 ba_com_type_backup 恢复表 ba_com_type
+2025-07-11 11:40:33 [INFO] 成功删除备份表 ba_com_type_backup
+2025-07-11 11:40:33 [INFO] 测试执行后
+2025-07-11 11:40:37 [INFO] 测试执行前
+2025-07-11 11:40:37 [INFO] 开始测试添加企业属性
+2025-07-11 11:40:37 [INFO] 成功备份表 ba_com_type 到 ba_com_type_backup
+2025-07-11 11:40:37 [INFO] 请求方式：post
+2025-07-11 11:40:37 [INFO] 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do?saveOrUpdate
+2025-07-11 11:40:37 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:40:37 [INFO] 请求体值：{'saveOrUpdate': '', 'tableName': 'ba_com_type', 'com_type_code': '456', 'com_type_name': '456'}
+2025-07-11 11:40:37 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:40:37 [INFO] 成功从 ba_com_type_backup 恢复表 ba_com_type
+2025-07-11 11:40:37 [INFO] 成功删除备份表 ba_com_type_backup
+2025-07-11 11:40:37 [INFO] 测试执行后
+2025-07-11 11:40:50 [INFO] 测试执行前
+2025-07-11 11:40:50 [INFO] 开始测试添加企业属性
+2025-07-11 11:40:50 [INFO] 成功备份表 ba_com_type 到 ba_com_type_backup
+2025-07-11 11:40:50 [INFO] 请求方式：post
+2025-07-11 11:40:50 [INFO] 接口地址：http://10.59.9.32/jeewms/cgFormBuildController.do?saveOrUpdate
+2025-07-11 11:40:50 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:40:50 [INFO] 请求体值：{'saveOrUpdate': '', 'tableName': 'ba_com_type', 'com_type_code': '456', 'com_type_name': '456'}
+2025-07-11 11:40:51 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:40:51 [INFO] 成功从 ba_com_type_backup 恢复表 ba_com_type
+2025-07-11 11:40:51 [INFO] 成功删除备份表 ba_com_type_backup
+2025-07-11 11:40:51 [INFO] 测试执行后

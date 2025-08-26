@@ -1,0 +1,32 @@
+2025-07-08 21:33:06 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:06 [[32mINFO[0m] -----------------===---{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '李博', 'wendu_cjsj': '2025-07-08 21:33:06', 'wendu_zhi': '19℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:06 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:06 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/cgFormBuildController.do
+2025-07-08 21:33:06 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:06 [[32mINFO[0m] 请求体值：{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '李博', 'wendu_cjsj': '2025-07-08 21:33:06', 'wendu_zhi': '19℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:06 [[32mINFO[0m] 编辑温度信息:
+2025-07-08 21:33:06 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:10 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:10 [[32mINFO[0m] -----------------===---{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '刘海燕', 'wendu_cjsj': '2025-07-08 21:33:10', 'wendu_zhi': '25℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:10 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:10 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/cgFormBuildController.do
+2025-07-08 21:33:10 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:10 [[32mINFO[0m] 请求体值：{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '刘海燕', 'wendu_cjsj': '2025-07-08 21:33:10', 'wendu_zhi': '25℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:10 [[32mINFO[0m] 编辑温度信息:
+2025-07-08 21:33:10 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:14 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:14 [[32mINFO[0m] -----------------===---{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '张慧', 'wendu_cjsj': '2025-07-08 21:33:14', 'wendu_zhi': '22℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:14 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:14 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/cgFormBuildController.do
+2025-07-08 21:33:14 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:14 [[32mINFO[0m] 请求体值：{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '张慧', 'wendu_cjsj': '2025-07-08 21:33:14', 'wendu_zhi': '22℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:14 [[32mINFO[0m] 编辑温度信息:
+2025-07-08 21:33:14 [[32mINFO[0m] 测试执行后
+2025-07-08 21:33:16 [[32mINFO[0m] 测试执行前
+2025-07-08 21:33:16 [[32mINFO[0m] -----------------===---{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '刘林', 'wendu_cjsj': '2025-07-08 21:33:16', 'wendu_zhi': '25℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:16 [[32mINFO[0m] 请求方式：post
+2025-07-08 21:33:16 [[32mINFO[0m] 接口地址：http://10.59.9.8:7007/jeewms/cgFormBuildController.do
+2025-07-08 21:33:16 [[32mINFO[0m] 请求头值：{'Cookie': 'JSESSIONID=5D35E8B09F8573C38DA6684680F4704C'}
+2025-07-08 21:33:16 [[32mINFO[0m] 请求体值：{'saveOrUpdate': '', 'id': None, 'create_name': None, 'create_by': None, 'create_date': '2025-07-03 20:42:48', 'update_name': '', 'update_by': '', 'update_date': '', 'sys_org_code': None, 'sys_company_code': None, 'bpm_status': 1, 'wendu_bz': '', 'wendu_dd': '刘林', 'wendu_cjsj': '2025-07-08 21:33:16', 'wendu_zhi': '25℃', 'tableName': 'wm_wendu'}
+2025-07-08 21:33:16 [[32mINFO[0m] 编辑温度信息:
+2025-07-08 21:33:16 [[32mINFO[0m] 测试执行后

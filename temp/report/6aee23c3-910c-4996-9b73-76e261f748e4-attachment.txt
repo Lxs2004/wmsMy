@@ -1,0 +1,30 @@
+2025-07-11 11:44:26 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:26 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:26 [INFO] 请求方式：post
+2025-07-11 11:44:26 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-11 11:44:26 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:26 [INFO] 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-11 11:44:26 [INFO] 添加商品
+2025-07-11 11:44:26 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:26 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:26 [INFO] 测试执行后 - 数据恢复完成
+2025-07-11 11:44:27 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:27 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:27 [INFO] 请求方式：post
+2025-07-11 11:44:27 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-11 11:44:27 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:27 [INFO] 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-11 11:44:27 [INFO] 添加商品
+2025-07-11 11:44:27 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:27 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:27 [INFO] 测试执行后 - 数据恢复完成
+2025-07-11 11:44:28 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:28 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:28 [INFO] 请求方式：post
+2025-07-11 11:44:28 [INFO] 接口地址：http://10.59.9.32/jeewms/mdGoodsController.do?doAdd
+2025-07-11 11:44:28 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:28 [INFO] 请求体值：{'suoShuKeHu': '002', 'cfWenCeng': '冷藏', 'chpShuXing': '日用', 'gaoDanPin': '12.0', 'shpBianMa': '661', 'shpBianMakh': '456', 'shpTiaoMa': '678', 'shpGuiGe': '合格', 'ppTuPian': '猪猪牌', 'sku': '无', 'shpMingCheng': '小瓜', 'ywMingCheng': 'yyw', 'shlDanWei': '个', 'zhlKg': '1kg', 'jfShpLei': '10', 'chlKongZhi': 'N', 'chlShl': '1', 'minStock': '1000'}
+2025-07-11 11:44:28 [INFO] 添加商品
+2025-07-11 11:44:28 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:28 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:28 [INFO] 测试执行后 - 数据恢复完成

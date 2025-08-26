@@ -1,0 +1,40 @@
+2025-07-11 11:44:29 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:29 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:29 [INFO] 请求方式：post
+2025-07-11 11:44:29 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:44:29 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:29 [INFO] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-11 11:44:29 [INFO] 其他入库
+2025-07-11 11:44:29 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:29 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:29 [INFO] 测试执行后 - 数据恢复完成
+2025-07-11 11:44:38 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:38 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:38 [INFO] 请求方式：post
+2025-07-11 11:44:38 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:44:38 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:38 [INFO] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-11 11:44:38 [INFO] 其他入库
+2025-07-11 11:44:38 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:38 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:38 [INFO] 测试执行后 - 数据恢复完成
+2025-07-11 11:44:44 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:44 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:44 [INFO] 请求方式：post
+2025-07-11 11:44:44 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:44:44 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:44 [INFO] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-11 11:44:44 [INFO] 其他入库
+2025-07-11 11:44:44 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:44 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:44 [INFO] 测试执行后 - 数据恢复完成
+2025-07-11 11:44:45 [INFO] 测试执行前 - 开始初始化
+2025-07-11 11:44:45 [INFO] 测试执行前 - 初始化完成
+2025-07-11 11:44:45 [INFO] 请求方式：post
+2025-07-11 11:44:45 [INFO] 接口地址：http://10.59.9.32/jeewms/wmImNoticeHController.do?doAdd
+2025-07-11 11:44:45 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:44:45 [INFO] 请求体值：{'cusCode': '002', 'imData': '2025-07-03 16:51:09', 'imCusCode': '1234', 'imCarNo': '2345', 'imCarDri': '黑山', 'supName': '蜜雪冰城', 'areaCode': 'A库区', 'storeCode': '345', 'orderTypeCode': '09', 'wmImNoticeIList[0].goodsCode': None, 'wmImNoticeIList[0].goodsCount': '5000', 'wmImNoticeIList[0].binPre': 'N'}
+2025-07-11 11:44:45 [INFO] 其他入库
+2025-07-11 11:44:45 [ERROR] 测试用例执行失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:44:45 [INFO] 测试执行后 - 开始清理
+2025-07-11 11:44:45 [INFO] 测试执行后 - 数据恢复完成

@@ -1,0 +1,33 @@
+2025-07-11 11:40:54 [INFO] 测试执行前
+2025-07-11 11:40:54 [INFO] 开始测试添加客户
+2025-07-11 11:40:54 [INFO] 成功备份表 md_cus 到 md_cus_backup
+2025-07-11 11:40:54 [INFO] 请求方式：post
+2025-07-11 11:40:54 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:40:54 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:40:54 [INFO] 请求体值：{'doAdd': '', 'id': '1001', 'xingYeFenLei': '止戈的属性', 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '止戈1', 'diZhi': '止戈1的地址', 'zhuLianXiRen': '止戈', 'shouJi': '13135960767'}
+2025-07-11 11:40:54 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:40:54 [INFO] 成功从 md_cus_backup 恢复表 md_cus
+2025-07-11 11:40:54 [INFO] 成功删除备份表 md_cus_backup
+2025-07-11 11:40:54 [INFO] 测试执行后
+2025-07-11 11:41:02 [INFO] 测试执行前
+2025-07-11 11:41:02 [INFO] 开始测试添加客户
+2025-07-11 11:41:02 [INFO] 成功备份表 md_cus 到 md_cus_backup
+2025-07-11 11:41:02 [INFO] 请求方式：post
+2025-07-11 11:41:02 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:41:02 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:41:02 [INFO] 请求体值：{'doAdd': '', 'id': '1001', 'xingYeFenLei': '止戈的属性', 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '止戈1', 'diZhi': '止戈1的地址', 'zhuLianXiRen': '止戈', 'shouJi': '13135960767'}
+2025-07-11 11:41:02 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:41:02 [INFO] 成功从 md_cus_backup 恢复表 md_cus
+2025-07-11 11:41:02 [INFO] 成功删除备份表 md_cus_backup
+2025-07-11 11:41:03 [INFO] 测试执行后
+2025-07-11 11:41:06 [INFO] 测试执行前
+2025-07-11 11:41:06 [INFO] 开始测试添加客户
+2025-07-11 11:41:06 [INFO] 成功备份表 md_cus 到 md_cus_backup
+2025-07-11 11:41:06 [INFO] 请求方式：post
+2025-07-11 11:41:06 [INFO] 接口地址：http://10.59.9.32/jeewms/mdCusController.do
+2025-07-11 11:41:06 [INFO] 请求头值：{'Cookie': 'JSESSIONID=C2A6210F6915BD122147BCCB77029ACA; JEECGINDEXSTYLE=ace;'}
+2025-07-11 11:41:06 [INFO] 请求体值：{'doAdd': '', 'id': '1001', 'xingYeFenLei': '止戈的属性', 'keHuShuXing': '10', 'keHuZhuangTai': '5', 'zhongWenQch': '止戈1', 'diZhi': '止戈1的地址', 'zhuLianXiRen': '止戈', 'shouJi': '13135960767'}
+2025-07-11 11:41:07 [ERROR] JSON解析失败: Expecting value: line 8 column 1 (char 7)
+2025-07-11 11:41:07 [INFO] 成功从 md_cus_backup 恢复表 md_cus
+2025-07-11 11:41:07 [INFO] 成功删除备份表 md_cus_backup
+2025-07-11 11:41:07 [INFO] 测试执行后

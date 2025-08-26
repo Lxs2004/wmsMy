@@ -1,0 +1,63 @@
+people:
+  -
+    username: 李天天  # 补充 username
+
+  -
+    username: 李甜甜
+
+  -
+    username: 李田田
+
+role:
+  -
+    case: case_001
+    roleName: 刘玉梅1
+    pageNum: 1
+    numPerPage: 30
+    casename: 成功查询账户信息
+    exp: "1"
+
+  -
+    case: case_002
+    roleName: 李
+    pageNum: 1
+    numPerPage: 30
+    casename: 成功查询账户信息
+    exp: "2"
+
+
+  -
+    case: case_003
+    roleName: 张三李四打架
+    pageNum: 1
+    numPerPage: 30
+    casename: 该账户不存在
+    exp: "0"
+
+  -
+    case: case_004
+    roleName:
+    pageNum:
+    numPerPage:
+    casename: 所有参数为空
+    exp: "红尘客栈"
+
+
+
+#  -
+#    title: 登录
+#    username: 18451121531  # 补充 username
+#    password: 12345678Aa  # 补充 password
+#
+#  -
+#    title: 登录
+#    username: 1845112153^
+#    password: 12345678Aa
+#
+#  -
+#    title: 登录
+#    username:
+#    password: 12345678Aa
+
+
+
